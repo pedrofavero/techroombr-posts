@@ -1,0 +1,10 @@
+semelhança roteiro x áudio: 98.9%
+números do roteiro: 1968, 90, 30, 1977, 1945, 2017
+números ouvidos:    1968, 90, 30, 1977, 1945, 2017
+números: todos ouvidos
+
+ROTEIRO:
+Em 1968, uma demo de 90 minutos mostrou o mouse, a videochamada e o hipertexto. De uma vez. Douglas Engelbart sentou num console em San Francisco e operou ao vivo um computador a 30 milhas dali. Na tela: janelas, texto editado a várias mãos, videoconferência com o laboratório. A plateia aplaudiu de pé. Mas o laboratório não sobreviveu. As verbas secaram, o sistema era difícil demais de usar e, em 1977, foi vendido. De 1945 a 2017. O mouse chegou a bilhões de pessoas, quase igual ao desenho de Bill English. Fontes no primeiro comentário.
+
+OUVIDO:
+Em 1968, uma demo de 90 minutos mostrou o mouse, a videochamada e o hipertesto, de uma vez. Douglas Engelbart sentou num console em San Francisco e operou ao vivo um computador a 30 milhas dali. Na tela, janelas, texto editado a várias mãos, videoconferência com o laboratório. A plateia aplaudiu de pé. Mas o laboratório não sobreviveu. As verbas secaram, o sistema era difícil demais de usar, e em 1977 foi vendido. De 1945 a 2017, o mouse chegou a bilhões de pessoas, quase igual ao desenho de Bill English. Fontes no primeiro comentário.
