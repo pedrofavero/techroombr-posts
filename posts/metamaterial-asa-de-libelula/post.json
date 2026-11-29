@@ -1,0 +1,158 @@
+{
+  "slug": "metamaterial-asa-de-libelula",
+  "categoria": "ESTUDO",
+  "theme": "paper",
+  "display": "sans",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/metamaterial-asa-de-libelula-1.jpg",
+      "title": "Asa de libélula inspira material que aguenta mais pancada",
+      "dek": "Engenheiros do MIT e da Northeastern trocaram o padrão repetido, tipo colmeia, por uma rede de vigas de todos os tamanhos, como as veias de uma asa. Na simulação, uma peça frágil embutida no material sofreu até 4,91 vezes menos tensão.",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "inner",
+      "kicker": "O problema",
+      "heading": "A colmeia é forte. Até o dia em que falha de uma vez",
+      "body": [
+        "Um **metamaterial** é um material cuja resistência vem do desenho da estrutura interna, não só da substância de que é feito. Os mais comuns repetem uma célula idêntica, como a treliça ou o favo de mel.",
+        "Esse padrão tem um defeito, segundo o MIT: como todas as células são iguais, todas reagem do mesmo jeito. Quando uma parte é furada ou trincada, o resto entorta e falha logo em seguida.",
+        "\"Passamos anos olhando microestruturas periódicas e ordenadas, e aprendemos que há muitas limitações\", diz Carlos Portela, professor de engenharia mecânica do MIT (tradução livre). A natureza faz diferente: as veias da asa de uma libélula vão de 0,1 mm a cerca de 50 mm de comprimento, segundo o artigo."
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "A receita",
+      "heading": "Como o computador desenha a rede",
+      "steps": [
+        {
+          "title": "Um ponto e um ângulo ao acaso",
+          "text": "Dentro de um quadrado, o programa sorteia um ponto e uma direção."
+        },
+        {
+          "title": "A linha cresce até bater",
+          "text": "A viga avança nos dois sentidos até encostar em outra viga ou na borda."
+        },
+        {
+          "title": "A próxima vem mais fina",
+          "text": "Cada nova linha é mais fina e mais curta que a anterior. Nas peças impressas, o processo se repetiu 500 vezes."
+        }
+      ],
+      "body": [
+        "Só dois números controlam tudo: a espessura da primeira linha e a velocidade com que a espessura cai. \"Dá para ajustar a rigidez do material só mudando esses dois parâmetros\", diz Portela (tradução livre)."
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Na simulação",
+      "heading": "Dois números, milhares de materiais",
+      "cells": [
+        {
+          "big": "2.600",
+          "label": "desenhos diferentes gerados pelo programa e simulados no computador"
+        },
+        {
+          "big": "24",
+          "unit": "×",
+          "label": "de variação na anisotropia, a medida de quanto a rigidez muda conforme a direção"
+        }
+      ],
+      "body": [
+        "No favo de mel hexagonal, a rigidez é quase igual em qualquer direção. Na rede nova, dá para escolher: quase igual ou muito diferente conforme a direção, com a mesma quantidade de material. Segundo o artigo, os desenhos cobrem 77% da área possível no gráfico de densidade por anisotropia."
+      ]
+    },
+    {
+      "type": "stat",
+      "kicker": "A casca de pomelo",
+      "big": "4,91",
+      "unit": " vezes",
+      "label": "menos tensão sobre uma peça frágil embutida no material, em simulação, na comparação com as redes convencionais",
+      "body": [
+        "A equipe desenhou uma versão com a rede mais densa nas bordas e mais aberta no centro, copiando a casca grossa do ==pomelo==, uma fruta cítrica grande. Num teste físico com um disco de acrílico no meio, a imagem de tensão mostrou bem menos franjas que nas redes quadrada e hexagonal. O número de 4,91 vezes vem da simulação, não do ensaio.",
+        "Segundo o MIT, a peça amorteceu e protegeu o objeto frágil embutido no centro."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "O teste de bancada",
+      "heading": "Placas de resina do tamanho de um cartão",
+      "photo": "fotos/metamaterial-asa-de-libelula-3.jpg",
+      "caption": "Foto: Osman Talha Dikyar / Unsplash",
+      "body": [
+        "As amostras foram impressas em 3D com resina de polímero, cada uma do tamanho de um cartão de crédito, com vigas que vão de micrômetros a centímetros. A equipe comparou a rede nova com três padrões clássicos (quadrado, hexagonal e Voronoi), todos com cerca de 42% de material sólido, 3 peças de cada.",
+        "Na compressão, a rede nova espalhou o dano: numa escala em que 0 é deformação perfeitamente uniforme e 1 é todo o dano num ponto só, ela ficou em 0,2 ou menos mesmo depois de ser achatada em 25% da altura. Segundo o MIT, as peças também receberam um peso em queda e resistiram melhor que a treliça e o favo de mel.",
+        "\"É mais eficiente em distribuir o dano e absorver energia\", diz Portela (tradução livre)."
+      ]
+    },
+    {
+      "type": "card",
+      "kicker": "Ficha do estudo",
+      "heading": "Quem fez, quem pagou, o que falta",
+      "rows": [
+        {
+          "k": "Publicação",
+          "v": "Nature, 11 nov. 2026, acesso aberto (doi 10.1038/s41586-026-11191-2); versão preprint no arXiv (2511.18108)"
+        },
+        {
+          "k": "Equipe",
+          "v": "MIT (Carlos Portela, Andrew Chen), Northeastern (Albert-László Barabási, Csaba Both) e Universidade de Utrecht"
+        },
+        {
+          "k": "Amostras",
+          "v": "placas planas de resina impressas em 3D; 3 de cada tipo, a 42% de densidade; 2.600 desenhos simulados"
+        },
+        {
+          "k": "Financiamento",
+          "v": "programa DMREF da Fundação Nacional de Ciência dos EUA, segundo o MIT"
+        },
+        {
+          "k": "O que falta",
+          "v": "só placas planas foram ensaiadas; as versões em 3D e a lente acústica existem só em simulação; nenhum capacete ou embalagem foi testado"
+        },
+        {
+          "k": "Conflitos",
+          "v": "o comunicado do MIT não menciona patentes nem empresas ligadas aos autores"
+        }
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três coisas para contar no jantar",
+      "check": [
+        "**A ideia:** em vez de repetir uma célula igual, o material é uma rede de vigas de todos os tamanhos, desenhada por um programa que só precisa de dois números.",
+        "**O resultado:** nas placas de teste, o dano se espalhou em vez de se concentrar; na simulação, a peça frágil no centro sofreu até 4,91 vezes menos tensão.",
+        "**A ressalva:** foram placas planas de resina, 3 de cada tipo. Capacete, embalagem e peças 3D ainda não foram testados."
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "Both, Chen, Gao, Mooij, Charara, Portela e Barabási, \"Scale-rich network-based metamaterials\", Nature, 11 nov. 2026 (doi 10.1038/s41586-026-11191-2); preprint arXiv 2511.18108",
+          "what": "dois parâmetros; 500 linhas; 2.600 desenhos; variação de 24 vezes e 77% da área; 3 peças de cada a 42%; dano em 0,2 ou menos a 25%; fator de 4,91 em simulação; veias da libélula de 0,1 a 50 mm"
+        },
+        {
+          "who": "MIT News (Jennifer Chu), \"Inspired by networks found in nature, engineers design stronger, more resilient 'metamaterials'\", 11 nov. 2026",
+          "what": "falha das células idênticas; cartão de crédito; micrômetros a centímetros; peso em queda e compressão; pomelo; citações de Portela; financiamento; aplicações"
+        },
+        {
+          "who": "Earth.com (Luis Arrais), 19 nov. 2026",
+          "what": "escala de 0 a 1 do dano; disco de acrílico; só placas planas; versões 3D e lente acústica em simulação; nenhum produto testado"
+        },
+        {
+          "who": "Nanowerk News, 11 nov. 2026",
+          "what": "resumo do estudo e aplicações (capacetes, blindagem, lentes acústicas)"
+        },
+        {
+          "who": "Fotos",
+          "what": "sai pixels e Osman Talha Dikyar, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "O favo de mel é a forma clássica de fazer um material leve e forte. O problema é que ele falha todo de uma vez.\n\nUm grupo do MIT e da Northeastern publicou na Nature um material desenhado como as redes da natureza: vigas de todos os tamanhos, geradas por um programa que só precisa de dois números. Nas placas de resina testadas, o dano se espalhou em vez de se concentrar num ponto. Na simulação, uma peça frágil no centro sofreu até 4,91 vezes menos tensão. Só placas planas foram ensaiadas, 3 de cada tipo; capacete e embalagem ainda são promessa.\n\nQue objeto do seu dia a dia você gostaria que aguentasse mais pancada?\n—\nFontes no último slide.\n#materiais #engenharia #ciencia #mit #impressao3d #natureza #tecnologia #techroombr"
+}

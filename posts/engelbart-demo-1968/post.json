@@ -1,0 +1,154 @@
+{
+  "slug": "engelbart-demo-1968",
+  "categoria": "HISTÓRIA",
+  "theme": "dark",
+  "display": "serif",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/engelbart-demo-1968-1.jpg",
+      "title": "1968: a demo que mostrou o mouse e a videochamada",
+      "dek": "Em 9 de dezembro de 1968, Douglas Engelbart sentou diante de mais de mil especialistas em San Francisco e operou, ao vivo, um computador a 30 milhas dali. Janelas, texto editado a várias mãos, videoconferência. O mundo levou décadas para alcançar.",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "inner",
+      "kicker": "O dia",
+      "heading": "90 minutos no auditório, com o computador em outra cidade",
+      "photo": "fotos/engelbart-demo-1968-2.jpg",
+      "caption": "Foto: ARTO SURAJ / Unsplash",
+      "body": [
+        "A sessão se chamava \"Um centro de pesquisa para aumentar o intelecto humano\" e fazia parte de uma conferência de computação no Civic Auditorium de San Francisco. Em vez de um púlpito, Engelbart sentou num console feito sob medida, com cadeira Eames e o primeiro mousepad do mundo, segundo o instituto que leva seu nome.",
+        "Dali ele operava o NLS, o sistema do seu laboratório no Stanford Research Institute (SRI), a 30 milhas de distância, projetado num telão. A ligação era por ==micro-ondas==, um link de rádio ponto a ponto. Colegas do laboratório apareciam por videoconferência.",
+        "Na tela: mouse, janelas, edição de texto, ==hipertexto== (texto com links para outros textos), edição colaborativa e correção ortográfica. No fim, a plateia aplaudiu de pé. O Museu de História da Computação fala em mais de mil pessoas; o instituto, em cerca de 2 mil."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Antes",
+      "heading": "Uma ideia de 1945 e um laboratório de 50 pessoas",
+      "body": [
+        "Em 1945, operador de radar da Marinha, Engelbart leu numa revista o artigo de Vannevar Bush sobre o Memex, uma máquina imaginária para guardar e ligar informações. Anos depois, engenheiro numa empresa aeroespacial de Mountain View, teve o que o museu chama de epifania: usar computadores para ampliar a inteligência humana.",
+        "Nos anos 1950 e começo dos 1960, a ideia era difícil de vender. Ele abriu um laboratório no SRI, batizado de Augmentation Research Center (ARC), que chegou a ter 50 pessoas. O dinheiro veio de Bob Taylor, primeiro na NASA e depois na ARPA, agência de pesquisa militar dos EUA.",
+        "Em meados dos anos 1960 a equipe já tinha protótipos das funções centrais. O NLS rodava em ==tempo compartilhado==: um único computador servia a umas duzentas pessoas, cada uma no seu terminal. O primeiro mouse foi esculpido num bloco de sequoia; a ideia era de Engelbart, o projeto, de Bill English."
+      ]
+    },
+    {
+      "type": "timeline",
+      "kicker": "Linha do tempo",
+      "heading": "Da revista ao marco histórico",
+      "items": [
+        {
+          "when": "1945",
+          "what": "Engelbart, operador de radar, lê o artigo de Vannevar Bush sobre o Memex"
+        },
+        {
+          "when": "anos 1960",
+          "what": "no SRI, o laboratório ARC prototipa mouse, janelas e edição compartilhada"
+        },
+        {
+          "when": "9 dez. 1968",
+          "what": "a demonstração de 90 minutos em San Francisco"
+        },
+        {
+          "when": "fim de 1969",
+          "what": "Bill Duvall, programador do ARC, é um dos dois primeiros usuários da ARPAnet"
+        },
+        {
+          "when": "1977",
+          "what": "o SRI vende o projeto ARC para a empresa Tymshare"
+        },
+        {
+          "when": "2017",
+          "what": "a demonstração vira marco histórico do IEEE, com placa no SRI"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "kicker": "Quem estava lá",
+      "text": "Para mim, ele foi Moisés abrindo o Mar Vermelho.",
+      "who": "Alan Kay, cientista da computação presente na demo, em 1998 (tradução livre)",
+      "body": [
+        "O instituto Doug Engelbart reúne três reações de quem assistiu: o \"romântico\" Alan Kay, o \"cético\" Andy van Dam e o \"convertido na hora\" Charles Irby. Bill English, engenheiro-chefe, montou e dirigiu a demo; Stewart Brand foi assistente de direção de palco, segundo o registro do IEEE."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Depois",
+      "heading": "O mouse venceu. O laboratório, não",
+      "photo": "fotos/engelbart-demo-1968-3.jpg",
+      "caption": "Foto: Jason Leung / Unsplash",
+      "body": [
+        "Depois da demo, segundo o Museu de História da Computação, a sorte do ARC começou a virar. Taylor deixou a ARPA em 1969, as verbas secaram e o SRI passou a cobrar mais. Usuários achavam o NLS difícil, com curva de aprendizado íngreme, e migravam para ferramentas mais simples e rápidas.",
+        "Taylor foi liderar o laboratório de sistemas do Xerox PARC, que contratou gente do ARC, como Bill English e Jeff Rulifson. \"A piada amarga era que o ARC era um programa de treinamento para o PARC\", escreve o museu (tradução livre). Em 1977 o SRI vendeu o projeto à Tymshare; Engelbart se aposentou em 1986 e fundou o Bootstrap Institute em 1988.",
+        "Pelo IEEE, as ideias da demo influenciaram o Xerox Alto e, mais tarde, o Macintosh e o Windows. O mouse, diz o museu, virou item doméstico de bilhões de pessoas praticamente como Bill English o desenhou."
+      ]
+    },
+    {
+      "type": "compare",
+      "kicker": "Balanço",
+      "heading": "O que o mundo pegou e o que deixou para trás",
+      "a": {
+        "title": "Virou cotidiano",
+        "lines": [
+          "o mouse",
+          "janelas na tela",
+          "edição de texto na tela",
+          "videoconferência",
+          "links entre textos (hipertexto)"
+        ]
+      },
+      "b": {
+        "title": "Ficou pelo caminho",
+        "lines": [
+          "o NLS em si: difícil de aprender",
+          "a ênfase na colaboração, deixada de fora no PARC",
+          "o laboratório ARC, vendido em 1977",
+          "a meta de Engelbart: ampliar o intelecto coletivo"
+        ]
+      },
+      "body": [
+        "O museu resume: o impacto de Engelbart foi em grande parte inverso ao que ele mesmo considerava importante. Seu texto de 2018 termina dizendo que, se um dia as ideias dele puderem ser testadas por completo, isso ainda está por vir."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três coisas para contar no jantar",
+      "check": [
+        "**O fato:** em 9 de dezembro de 1968, uma demo de 90 minutos em San Francisco mostrou mouse, janelas, hipertexto, edição compartilhada e videoconferência, operando um computador a 30 milhas dali.",
+        "**A virada:** o laboratório que fez tudo isso perdeu verba, perdeu gente para o Xerox PARC e foi vendido em 1977. O sistema era difícil demais de usar.",
+        "**O que ficou:** o mouse, quase igual ao desenho de Bill English; e a pergunta de Engelbart, ainda aberta: computadores servem para ampliar a inteligência das pessoas ou só para fazer tarefas?"
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "Doug Engelbart Institute, \"The Demo\" (dougengelbart.org/theDemo)",
+          "what": "9 dez. 1968; Civic Auditorium; título da sessão; 90 minutos; console, cadeira Eames e mousepad; 30 milhas; telão; cerca de 2 mil pessoas; ovação de pé; citação de Alan Kay (1998); reações de van Dam e Irby"
+        },
+        {
+          "who": "Computer History Museum (Marc Weber), \"Net@50: Did Engelbart's 'Mother of All Demos' Launch the Connected World?\", 9 dez. 2018",
+          "what": "mais de mil pessoas; 1945 e o Memex; ARC e 50 pessoas; Taylor, NASA e ARPA; tempo compartilhado; mouse de sequoia e Bill English; declínio do ARC; PARC e a \"piada amarga\"; Tymshare 1977; 1986 e 1988; impacto inverso"
+        },
+        {
+          "who": "IEEE, ETHW, Milestone \"Public Demonstration of Online Systems and Personal Computing, 1968\"",
+          "what": "link de micro-ondas com o SRI em Menlo Park; hipertexto, edição colaborativa, correção ortográfica; English como diretor de palco e Brand como assistente; influência no Alto, Macintosh e Windows; placa de 2017"
+        },
+        {
+          "who": "History of Information (Jeremy Norman), \"Douglas Engelbart Demonstrates Hypertext...\"",
+          "what": "data e sistema NLS; esta fonte fala em 100 minutos e em \"Convention Center\"; as demais, 90 minutos e Civic Auditorium"
+        },
+        {
+          "who": "Fotos",
+          "what": "Ishan Sharma, ARTO SURAJ e Jason Leung, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "A demonstração mais famosa da história da computação terminou com o laboratório que a fez perdendo verba, gente e, em 1977, o próprio nome.\n\nEm 9 de dezembro de 1968, Douglas Engelbart operou ao vivo, de San Francisco, um computador a 30 milhas de distância e mostrou mouse, janelas, hipertexto, edição compartilhada e videoconferência a mais de mil especialistas. As fontes divergem no tamanho da plateia (mais de mil ou cerca de 2 mil) e na duração (90 ou 100 minutos). O mouse virou item de bilhões de pessoas; a meta dele, ampliar o intelecto coletivo, segue em aberto segundo o Museu de História da Computação.\n\nQual tecnologia de hoje você acha que vai parecer óbvia daqui a 50 anos?\n—\nFontes no último slide.\n#historia #computacao #mouse #engelbart #internet #tecnologia #techroombr"
+}
