@@ -21,7 +21,7 @@
       "caption": "Foto: ARTO SURAJ / Unsplash",
       "body": [
         "A sessão se chamava \"Um centro de pesquisa para aumentar o intelecto humano\" e fazia parte de uma conferência de computação no Civic Auditorium de San Francisco. Em vez de um púlpito, Engelbart sentou num console feito sob medida, com cadeira Eames e o primeiro mousepad do mundo, segundo o instituto que leva seu nome.",
-        "Dali ele operava o NLS, o sistema do seu laboratório no Stanford Research Institute (SRI), a 30 milhas de distância, projetado num telão. A ligação era por ==micro-ondas==, um link de rádio ponto a ponto. Colegas do laboratório apareciam por videoconferência.",
+        "Dali ele operava o NLS, o sistema do seu laboratório no Stanford Research Institute (SRI), a 30 milhas de distância, projetado num telão. A ligação com o SRI, em Menlo Park, era por um link de micro-ondas, segundo o registro do IEEE. Colegas do laboratório apareciam por videoconferência.",
         "Na tela: mouse, janelas, edição de texto, ==hipertexto== (texto com links para outros textos), edição colaborativa e correção ortográfica. No fim, a plateia aplaudiu de pé. O Museu de História da Computação fala em mais de mil pessoas; o instituto, em cerca de 2 mil."
       ]
     },
@@ -30,8 +30,8 @@
       "kicker": "Antes",
       "heading": "Uma ideia de 1945 e um laboratório de 50 pessoas",
       "body": [
-        "Em 1945, operador de radar da Marinha, Engelbart leu numa revista o artigo de Vannevar Bush sobre o Memex, uma máquina imaginária para guardar e ligar informações. Anos depois, engenheiro numa empresa aeroespacial de Mountain View, teve o que o museu chama de epifania: usar computadores para ampliar a inteligência humana.",
-        "Nos anos 1950 e começo dos 1960, a ideia era difícil de vender. Ele abriu um laboratório no SRI, batizado de Augmentation Research Center (ARC), que chegou a ter 50 pessoas. O dinheiro veio de Bob Taylor, primeiro na NASA e depois na ARPA, agência de pesquisa militar dos EUA.",
+        "Em 1945, operador de radar da Marinha, Engelbart leu numa revista o artigo de Vannevar Bush que imaginava uma mesa chamada Memex. Anos depois, engenheiro numa empresa aeroespacial de Mountain View, teve o que o museu chama de epifania: usar computadores para ampliar a inteligência humana.",
+        "Nos anos 1950 e começo dos 1960, a ideia era difícil de vender. Ele abriu um laboratório no SRI, batizado de Augmented Human Intellect Research Center e depois encurtado para Augmentation Research Center (ARC), que chegou a ter 50 pessoas. O dinheiro veio de Bob Taylor, primeiro na NASA e depois na ARPA, agência de pesquisa militar dos EUA.",
         "Em meados dos anos 1960 a equipe já tinha protótipos das funções centrais. O NLS rodava em ==tempo compartilhado==: um único computador servia a umas duzentas pessoas, cada uma no seu terminal. O primeiro mouse foi esculpido num bloco de sequoia; a ideia era de Engelbart, o projeto, de Bill English."
       ]
     },
@@ -46,7 +46,7 @@
         },
         {
           "when": "anos 1960",
-          "what": "no SRI, o laboratório ARC prototipa mouse, janelas e edição compartilhada"
+          "what": "em meados da década, o laboratório ARC já tem protótipos das funções centrais; o primeiro mouse é esculpido em sequoia"
         },
         {
           "when": "9 dez. 1968",
@@ -70,7 +70,7 @@
       "type": "quote",
       "kicker": "Quem estava lá",
       "text": "Para mim, ele foi Moisés abrindo o Mar Vermelho.",
-      "who": "Alan Kay, cientista da computação presente na demo, em 1998 (tradução livre)",
+      "who": "Alan Kay, um dos presentes, em 1998 (tradução livre)",
       "body": [
         "O instituto Doug Engelbart reúne três reações de quem assistiu: o \"romântico\" Alan Kay, o \"cético\" Andy van Dam e o \"convertido na hora\" Charles Irby. Bill English, engenheiro-chefe, montou e dirigiu a demo; Stewart Brand foi assistente de direção de palco, segundo o registro do IEEE."
       ]
@@ -90,28 +90,28 @@
     {
       "type": "compare",
       "kicker": "Balanço",
-      "heading": "O que o mundo pegou e o que deixou para trás",
+      "heading": "O que a plateia viu e o que veio depois",
       "a": {
-        "title": "Virou cotidiano",
+        "title": "Na tela, em 1968",
         "lines": [
           "o mouse",
-          "janelas na tela",
-          "edição de texto na tela",
+          "janelas",
+          "edição de texto",
           "videoconferência",
-          "links entre textos (hipertexto)"
+          "hipertexto e edição colaborativa"
         ]
       },
       "b": {
-        "title": "Ficou pelo caminho",
+        "title": "Depois, segundo o museu",
         "lines": [
-          "o NLS em si: difícil de aprender",
-          "a ênfase na colaboração, deixada de fora no PARC",
-          "o laboratório ARC, vendido em 1977",
-          "a meta de Engelbart: ampliar o intelecto coletivo"
+          "o mouse chegou a bilhões, como English o desenhou",
+          "o NLS era difícil; usuários migraram",
+          "o PARC deixou de fora o hipertexto e a colaboração",
+          "o ARC foi vendido em 1977"
         ]
       },
       "body": [
-        "O museu resume: o impacto de Engelbart foi em grande parte inverso ao que ele mesmo considerava importante. Seu texto de 2018 termina dizendo que, se um dia as ideias dele puderem ser testadas por completo, isso ainda está por vir."
+        "O museu resume: o impacto de Engelbart foi em grande parte inverso ao que ele mesmo considerava importante. O PARC, diz o texto, deixou de lado a ênfase na colaboração e na ampliação do intelecto humano. E termina: se um dia as ideias dele puderem ser testadas por completo, isso ainda está por vir."
       ]
     },
     {
@@ -121,7 +121,7 @@
       "check": [
         "**O fato:** em 9 de dezembro de 1968, uma demo de 90 minutos em San Francisco mostrou mouse, janelas, hipertexto, edição compartilhada e videoconferência, operando um computador a 30 milhas dali.",
         "**A virada:** o laboratório que fez tudo isso perdeu verba, perdeu gente para o Xerox PARC e foi vendido em 1977. O sistema era difícil demais de usar.",
-        "**O que ficou:** o mouse, quase igual ao desenho de Bill English; e a pergunta de Engelbart, ainda aberta: computadores servem para ampliar a inteligência das pessoas ou só para fazer tarefas?"
+        "**O que ficou:** o mouse, quase igual ao desenho de Bill English; e as ideias de Engelbart sobre ampliar o intelecto humano, que, segundo o museu, ainda não foram testadas por completo."
       ]
     },
     {
@@ -137,11 +137,11 @@
         },
         {
           "who": "IEEE, ETHW, Milestone \"Public Demonstration of Online Systems and Personal Computing, 1968\"",
-          "what": "link de micro-ondas com o SRI em Menlo Park; hipertexto, edição colaborativa, correção ortográfica; English como diretor de palco e Brand como assistente; influência no Alto, Macintosh e Windows; placa de 2017"
+          "what": "link de micro-ondas com o SRI em Menlo Park; hipertexto, edição colaborativa, correção ortográfica; English como diretor de palco e Brand como assistente; influência no Alto, Macintosh e Windows; placa de 2017; nota que corrige \"Brooks Hall\" para Civic Auditorium"
         },
         {
           "who": "History of Information (Jeremy Norman), \"Douglas Engelbart Demonstrates Hypertext...\"",
-          "what": "data e sistema NLS; esta fonte fala em 100 minutos e em \"Convention Center\"; as demais, 90 minutos e Civic Auditorium"
+          "what": "data e sistema NLS; esta fonte fala em 100 minutos e em \"Convention Center\"; o instituto e o museu falam em 90 minutos, e o instituto e o IEEE, em Civic Auditorium"
         },
         {
           "who": "Fotos",

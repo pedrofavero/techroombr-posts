@@ -18,9 +18,9 @@
       "kicker": "O problema",
       "heading": "A colmeia é forte. Até o dia em que falha de uma vez",
       "body": [
-        "Um **metamaterial** é um material cuja resistência vem do desenho da estrutura interna, não só da substância de que é feito. Os mais comuns repetem uma célula idêntica, como a treliça ou o favo de mel.",
+        "Um **metamaterial** é um material sintético cuja estrutura interna dá ao conjunto propriedades que não existem na natureza, segundo o MIT. Os mais comuns repetem uma célula idêntica, como a treliça ou o favo de mel.",
         "Esse padrão tem um defeito, segundo o MIT: como todas as células são iguais, todas reagem do mesmo jeito. Quando uma parte é furada ou trincada, o resto entorta e falha logo em seguida.",
-        "\"Passamos anos olhando microestruturas periódicas e ordenadas, e aprendemos que há muitas limitações\", diz Carlos Portela, professor de engenharia mecânica do MIT (tradução livre). A natureza faz diferente: as veias da asa de uma libélula vão de 0,1 mm a cerca de 50 mm de comprimento, segundo o artigo."
+        "\"Passamos anos olhando microestruturas periódicas e ordenadas, e aprendemos que há muitas limitações\", diz Carlos Portela, professor associado de engenharia mecânica do MIT (tradução livre). A natureza faz diferente: as veias da asa de uma libélula vão de 0,1 mm a cerca de 50 mm de comprimento, segundo o artigo."
       ]
     },
     {
@@ -38,7 +38,7 @@
         },
         {
           "title": "A próxima vem mais fina",
-          "text": "Cada nova linha é mais fina e mais curta que a anterior. Nas peças impressas, o processo se repetiu 500 vezes."
+          "text": "Cada nova linha é mais fina que a anterior e, em média, mais curta. Nas peças impressas, o processo se repetiu 500 vezes."
         }
       ],
       "body": [
@@ -61,7 +61,7 @@
         }
       ],
       "body": [
-        "No favo de mel hexagonal, a rigidez é quase igual em qualquer direção. Na rede nova, dá para escolher: quase igual ou muito diferente conforme a direção, com a mesma quantidade de material. Segundo o artigo, os desenhos cobrem 77% da área possível no gráfico de densidade por anisotropia."
+        "Segundo o artigo, o favo hexagonal fica perto da rigidez igual em todas as direções numa ampla faixa de densidades: índice entre 0,87 e 0,94, numa escala em que 1 é igual. Na rede nova, com 40% de material, o índice vai de 0,12 a 0,88: dá para escolher. Os 2.600 desenhos cobrem 77% da área possível no gráfico de densidade por anisotropia."
       ]
     },
     {
@@ -102,7 +102,7 @@
         },
         {
           "k": "Amostras",
-          "v": "placas planas de resina impressas em 3D; 3 de cada tipo, a 42% de densidade; 2.600 desenhos simulados"
+          "v": "placas planas de resina impressas em 3D; 3 de cada tipo, a cerca de 42% de densidade; 2.600 desenhos simulados"
         },
         {
           "k": "Financiamento",
@@ -133,7 +133,7 @@
       "items": [
         {
           "who": "Both, Chen, Gao, Mooij, Charara, Portela e Barabási, \"Scale-rich network-based metamaterials\", Nature, 11 nov. 2026 (doi 10.1038/s41586-026-11191-2); preprint arXiv 2511.18108",
-          "what": "dois parâmetros; 500 linhas; 2.600 desenhos; variação de 24 vezes e 77% da área; 3 peças de cada a 42%; dano em 0,2 ou menos a 25%; fator de 4,91 em simulação; veias da libélula de 0,1 a 50 mm"
+          "what": "dois parâmetros; 500 linhas; 2.600 desenhos; variação de 24 vezes e 77% da área; índices de anisotropia do hexagonal e da rede a 40%; 3 peças de cada a 42%; dano em 0,2 ou menos a 25%; fator de 4,91 em simulação; veias da libélula de 0,1 a 50 mm"
         },
         {
           "who": "MIT News (Jennifer Chu), \"Inspired by networks found in nature, engineers design stronger, more resilient 'metamaterials'\", 11 nov. 2026",
