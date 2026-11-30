@@ -1,10 +1,10 @@
-semelhança roteiro x áudio: 96.2%
-números do roteiro: 30, 40, 2, 3, 15
+semelhança roteiro x áudio: 96.8%
+números do roteiro: 30, 40, 15, 2, 3
 números ouvidos:    30, 40, 15, 2, 3
 números: todos ouvidos
 
 ROTEIRO:
-Tirar um tanque leva de 30 a 40 drones, estima um analista que visita o front da Ucrânia. Parte sofre interferência ou não explode. E os vídeos que viralizam mostram só os acertos. Ninguém filma os erros. Mas o drone voa sozinho? Não. Cada equipe tem 2 ou 3 pessoas: piloto, alguém para navegar e um técnico. Autonomia existe só no fim do trajeto, numa fração minúscula dos ataques. Para ele, foi superestimada. Eles dominam uma faixa de uns 15 quilômetros para cada lado da linha de frente. Fontes no primeiro comentário.
+Tirar um tanque leva de 30 a 40 drones, estima um analista que visita o front da Ucrânia. Parte sofre interferência ou não explode. E os vídeos que viralizam mostram só os acertos. Ninguém filma os erros. Mas o drone voa sozinho? Não. Cada equipe tem duas ou três pessoas: piloto, alguém para navegar e um técnico. Autonomia existe só no fim do trajeto, numa fração minúscula dos ataques. Para ele, em parte, foi superestimada. Eles dominam uma faixa de uns 15 quilômetros para cada lado da linha de frente. Fontes no primeiro comentário.
 
 OUVIDO:
-Tirar um tanque e leva de 30 a 40 drones estima um analista que visita o front da Ucrânia. Parte sofre interferência ou não explode e os vídeos que viralizam mostram só os acertos. Ninguém filma os erros. Mas o drone voa sozinho, não. Cada equipe tem dois ou três pessoas, piloto alguém para navegar e um técnico. Autonomia existe só no fim do trajeto numa fração minúscula dos ataques. Para ele foi superestimada. Eles dominam uma faixa de uns 15 km para cada lado da linha de frente. Fontes no primeiro comentário.
+Tirar um tanque leva de 30 a 40 drones, estimam a analista que visita o front da Ucrânia. Parte sofre interferência ou não explode e os vídeos que viralizam mostram só os acertos, ninguém filma os erros. Mas o drone voa sozinho, não. Cada equipe tem duas ou três pessoas, piloto alguém para navegar e um técnico. Autonomia existe só no fim do trajeto numa fração minúscula dos ataques, para ele em parte foi superestimada. Eles dominam uma faixa de uns 15 km para cada lado da linha de frente. Fontes no primeiro comentário.
