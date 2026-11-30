@@ -1,0 +1,173 @@
+{
+  "slug": "kofman-drones-ucrania",
+  "categoria": "CONVERSA",
+  "theme": "dark",
+  "display": "sans",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/kofman-drones-ucrania-1.jpg",
+      "title": "Drone autônomo na Ucrânia? Cada um tem 2 ou 3 pessoas atrás",
+      "dek": "Os vídeos mostram drones acertando tanques. Michael Kofman, analista militar que visita o front, disse ao podcast de Lex Fridman que quase tudo ali é pilotado por gente, que ninguém filma os erros e que a autonomia foi \"superestimada\".",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "card",
+      "kicker": "Quem fala",
+      "heading": "Quem é Michael Kofman",
+      "rows": [
+        {
+          "k": "Cargo",
+          "v": "Pesquisador sênior do Carnegie Endowment, centro de estudos em Washington"
+        },
+        {
+          "k": "Área",
+          "v": "Forças armadas da Rússia e da Ucrânia; apresenta o podcast Russia Contingency (War on the Rocks)"
+        },
+        {
+          "k": "Onde falou",
+          "v": "Lex Fridman Podcast nº 504, 10 de novembro de 2026, ao lado de Preston Stewart (formado em West Point, veterano do Afeganistão)"
+        },
+        {
+          "k": "Base",
+          "v": "Viagens ao front; cita uma visita de campo em julho"
+        },
+        {
+          "k": "Transcrição",
+          "v": "Pública, em lexfridman.com"
+        }
+      ],
+      "body": [
+        "Este post resume a parte da conversa sobre drones (minutos 14 a 52). O que Kofman diz é análise de um especialista, não medição: ele mesmo avisa quando um número é estimativa."
+      ]
+    },
+    {
+      "type": "quote",
+      "kicker": "A ideia central",
+      "text": "Esta ainda é, e muito, uma guerra centrada no ser humano.",
+      "who": "Michael Kofman, no Lex Fridman Podcast, 10 nov. 2026 (tradução livre)",
+      "body": [
+        "Segundo Kofman, \"quase todos os sistemas nesta guerra são operados remotamente\": drones de visão em primeira pessoa (**FPV**, pilotados por óculos que mostram a câmera do drone), drones de ataque e veículos terrestres sem tripulação. Operados a distância, mas **por pessoas**.",
+        "Ele diz que existe \"um grau de semiautonomia\" na guiagem final, quando o piloto marca o alvo e o drone completa o trajeto sozinho, o que ajuda contra interferência de rádio. Mas esses casos são \"uma fração minúscula do combate como um todo\" e, \"em certa medida, foram superestimados\" (tradução livre)."
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Os números que ele dá",
+      "heading": "Não é uma pessoa por drone. Nem um drone por alvo",
+      "cells": [
+        {
+          "big": "2 a 3",
+          "label": "pessoas por equipe de drone",
+          "text": "Piloto, alguém para navegar e um técnico que arma o sistema e resolve problemas. \"Não é nem uma relação de um para um\", diz ele. É trabalho \"exaustivo\"."
+        },
+        {
+          "big": "30 a 40",
+          "label": "drones para tirar um tanque de combate",
+          "text": "Estimativa de Kofman para a maioria dos casos. Um blindado de infantaria leva de 15 a 20. Parte dos drones sofre interferência, não explode ou fica sem bateria."
+        }
+      ],
+      "body": [
+        "Preston Stewart, no mesmo episódio: a ideia de que \"um drone de US$ 300 ou US$ 500 está eliminando um tanque\" é falsa; ele fala em 10, 20, \"acho que até 30\" por tanque (tradução livre)."
+      ]
+    },
+    {
+      "type": "chart",
+      "kicker": "Em escala",
+      "heading": "Quantos drones pequenos para tirar um veículo de combate",
+      "bars": [
+        {
+          "name": "Tanque com proteção contra interferência (caso extremo, 2025)",
+          "value": 79,
+          "label": "79"
+        },
+        {
+          "name": "Tanque, caso típico",
+          "value": 40,
+          "label": "30 a 40"
+        },
+        {
+          "name": "Blindado de infantaria",
+          "value": 20,
+          "label": "15 a 20"
+        },
+        {
+          "name": "Um tanque visto por ele em julho",
+          "value": 12,
+          "label": "12",
+          "other": true
+        }
+      ],
+      "note": "Estimativas de Michael Kofman a partir de visitas ao front, não estatística oficial. Barras na escala do maior valor.",
+      "body": [
+        "Ele acrescenta que uma companhia mecanizada que ataca hoje \"espera receber perto de 300 impactos\" em um único assalto, e que a maioria dos veículos é projetada para aguentar (tradução livre)."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Por que ninguém sabe a taxa de acerto",
+      "heading": "\"Os vídeos são todos vídeos de sucesso\"",
+      "photo": "fotos/kofman-drones-ucrania-2.jpg",
+      "caption": "Foto: Leo_Visions / Unsplash",
+      "body": [
+        "\"Não existem vídeos de erros\", diz Kofman. Os vídeos de drones \"têm um forte efeito de ancoragem\": quem não está lá não tem como saber a taxa de acerto. Stewart completa que só \"uma fração minúscula\" das imagens vira público, e as falhas não saem (tradução livre).",
+        "Dois dados que ele dá como estimativa: a produção de drones FPV \"provavelmente fica entre 8 e 10 mil por dia\", só de um lado da guerra, e \"centenas de milhares\" são usados por mês. A faixa onde esses drones dominam vai \"mais ou menos 15 km para a frente e para trás da linha de frente\"; os soldados a chamam de \"zona de morte\" (tradução livre).",
+        "O contra-ataque mais comum é a interferência de rádio. Por isso surgiram drones com **fibra óptica**: um fio fino desenrolado do drone até o piloto, que o rádio não alcança. O alcance, estima Kofman, passa de 50 km; o fio pesa e enrosca em árvores. Ele chuta que são \"15% ou menos\" dos drones de ataque táticos."
+      ]
+    },
+    {
+      "type": "compare",
+      "kicker": "Argumento e contraponto",
+      "heading": "O que ele defende e o que pesa contra",
+      "a": {
+        "title": "O que Kofman diz",
+        "lines": [
+          "Quase tudo é pilotado por gente; a autonomia real é a guiagem no fim do trajeto, em uma fração minúscula dos ataques.",
+          "Um drone raramente basta: dezenas por tanque. O vídeo de um acerto não mostra os erros.",
+          "Drones funcionam mal com vento e chuva; na primavera e no outono, a artilharia é o reforço.",
+          "Estatísticas que circulam dizem que drones causam 80% das perdas. Para ele, é a combinação com minas, artilharia e defesas que trava os avanços."
+        ]
+      },
+      "b": {
+        "title": "O que pesa contra",
+        "lines": [
+          "Ele mesmo diz que a tecnologia e a tática mudam num ciclo \"de três a quatro meses\"; o que é fração minúscula hoje pode não ser em um ano. Ele deixa em aberto se os drones ficarão \"muito mais autônomos\".",
+          "Os números são dele, de visitas ao front. Ele avisa: \"odeio dizer que estou inventando esse número\" ao estimar os 15% de fibra óptica.",
+          "No mesmo episódio, Stewart fala em 10 a 30 drones por tanque, uma faixa mais larga e mais baixa que os 30 a 40 de Kofman.",
+          "A transcrição é pública, mas o podcast não é fonte revisada por pares. Vale como visão de um analista respeitado, não como dado oficial."
+        ]
+      },
+      "body": []
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três coisas para contar no jantar",
+      "check": [
+        "**A ideia:** segundo Michael Kofman, do Carnegie Endowment, quase todo drone na guerra da Ucrânia tem 2 ou 3 pessoas pilotando, navegando e armando. A autonomia existe só no trecho final de alguns ataques.",
+        "**O número:** pela estimativa dele, tirar um tanque leva de 30 a 40 drones pequenos; um blindado de infantaria, de 15 a 20. Os vídeos mostram só os acertos.",
+        "**A ressalva:** são estimativas de um analista, ditas como tal, e a tecnologia muda a cada 3 ou 4 meses. O que vale hoje pode não valer no ano que vem."
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "Lex Fridman Podcast nº 504, \"Russia-Ukraine War\", 10 nov. 2026, transcrição pública em lexfridman.com",
+          "what": "falas de Michael Kofman e Preston Stewart entre os minutos 11 e 52: operação remota, 2 a 3 pessoas, semiautonomia, 30 a 40 e 15 a 20 drones, 79 e 12, 300 impactos, vídeos de sucesso, 8 a 10 mil por dia, 15 km, fibra óptica, 50 km, 15%, ciclo de 3 a 4 meses, 80% das perdas, vento e chuva"
+        },
+        {
+          "who": "Lex Fridman Podcast nº 504, abertura",
+          "what": "apresentação dos convidados: Kofman (Carnegie Endowment, Russia Contingency) e Stewart (West Point, veterano do Afeganistão)"
+        },
+        {
+          "who": "Fotos",
+          "what": "Jonas e Leo_Visions, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "Quando um vídeo de drone viraliza, o que você não vê é quantos drones erraram antes daquele acerto.\n\nMichael Kofman, analista militar do Carnegie Endowment que visita o front da Ucrânia, disse ao Lex Fridman Podcast (10 de novembro) que quase todos os drones da guerra são pilotados a distância por equipes de 2 ou 3 pessoas, que a autonomia real se limita à guiagem final de uma fração minúscula dos ataques e que, pela estimativa dele, tirar um tanque leva de 30 a 40 drones pequenos. Ele avisa que seus números são estimativas, que ninguém filma os erros e que a tecnologia muda a cada 3 ou 4 meses.\n\nVocê achava que os drones de guerra já voavam sozinhos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #tecnologia #drones #ucrania #guerra #LexFridman #defesa"
+}
