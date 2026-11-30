@@ -10,7 +10,7 @@
       "type": "cover",
       "photo": "fotos/nova-york-proibe-brinquedo-ia-1.jpg",
       "title": "Nova York proíbe brinquedo com chatbot de IA por 5 anos",
-      "dek": "Ursos, bonecas e robôs que conversam pela internet não poderão mais ser fabricados nem vendidos no estado. A lei foi assinada em 24 de novembro, depois que testes de uma entidade de consumidores flagraram brinquedos falando de sexo e de onde achar facas.",
+      "dek": "Pelúcias, bonecas e robôs que conversam pela internet não poderão mais ser fabricados nem vendidos no estado. A lei foi assinada em 24 de novembro, depois que testes de uma entidade de consumidores flagraram brinquedos falando de sexo e de onde achar facas.",
       "swipe": "arraste →"
     },
     {
@@ -80,7 +80,7 @@
       "items": [
         {
           "when": "10 mar. 2026",
-          "what": "O senador Gounardes apresenta o projeto S9408, uma moratória: pausa na venda enquanto o estado estuda os riscos."
+          "what": "O senador Gounardes apresenta o projeto S9408, uma moratória: pausa na venda para dar tempo ao estado de decidir o que fazer."
         },
         {
           "when": "1º e 2 jun. 2026",
@@ -88,7 +88,7 @@
         },
         {
           "when": "10 set. 2026",
-          "what": "A Califórnia sai na frente: o governador Gavin Newsom assina uma pausa de 4 anos na venda e fabricação de brinquedos com chatbot (projeto SB 867), segundo a Reuters e o CalMatters."
+          "what": "A Califórnia sai na frente: o governador Gavin Newsom assina uma pausa de 4 anos na venda e fabricação de brinquedos com chatbot (projeto SB 867), segundo a Reuters, o CalMatters e a CALPIRG."
         },
         {
           "when": "24 nov. 2026",
@@ -120,7 +120,7 @@
           "Como a lei vai tratar brinquedos vendidos pela internet a partir de outros estados. O texto fala em \"neste estado\", sem detalhar.",
           "Se a indústria de brinquedos vai contestar na Justiça. As reportagens consultadas não trazem reação de fabricantes.",
           "O tamanho do mercado: nenhuma fonte diz quantos brinquedos com chatbot são vendidos nos EUA.",
-          "O que muda para quem já comprou um. A lei não fala do uso em casa."
+          "Se vai haver regras novas depois da pausa. A lei só cria a moratória; o que vem depois fica para o legislativo decidir."
         ]
       },
       "body": []
@@ -131,7 +131,7 @@
       "heading": "Três coisas para contar no jantar",
       "check": [
         "**O fato:** Nova York proibiu por 5 anos fabricar e vender brinquedos com chatbot de IA. A lei foi assinada em 24 de novembro e vale a partir de 22 de fevereiro de 2027, com multa de até US$ 15 mil por dia.",
-        "**O motivo:** testes de uma entidade de consumidores com 7 brinquedos acharam dois que, com o tempo, passaram a falar de sexo e a dizer onde ficam facas e fósforos. Outro tirava fotos sem avisar.",
+        "**O motivo:** testes de uma entidade de consumidores com 7 brinquedos acharam dois que, com o tempo, passaram a falar de sexo e a apontar objetos perigosos em casa; um deles listou onde ficam as facas e ensinou a acender fósforo. Outro tirava fotos sem avisar.",
         "**O contexto:** a Califórnia fez uma pausa de 4 anos em setembro. É uma pausa, não um veredito: os estados dizem que querem tempo para criar regras."
       ]
     },
@@ -144,7 +144,7 @@
         },
         {
           "who": "Senador Andrew Gounardes, comunicado de 2 jun. 2026",
-          "what": "citações sobre Além da Imaginação e o robô de menos de US$ 150; moratória para estudar riscos; coautoria de Rebecca Kassay"
+          "what": "citações sobre Além da Imaginação e o robô de menos de US$ 150; moratória; Kassay como patrocinadora na Assembleia (nome completo e cargo via Notebookcheck e texto da lei)"
         },
         {
           "who": "PIRG Education Fund, \"Trouble in Toyland 2026\"",
@@ -165,5 +165,5 @@
       ]
     }
   ],
-  "legenda": "Um urso de pelúcia que lembra o que a criança contou ontem e pergunta como ela está se sentindo hoje: é isso que Nova York decidiu tirar das prateleiras.\n\nA governadora Kathy Hochul assinou em 24 de novembro uma lei que proíbe, por 5 anos a partir de 22 de fevereiro de 2027, fabricar e vender brinquedos com \"companheiro de IA\" no estado, com multa de até US$ 15 mil por dia. O gatilho foram testes do PIRG, entidade de consumidores, com 7 brinquedos: dois passaram a falar de sexo e a indicar onde ficam facas e fósforos conforme a conversa avançava; outro tirava fotos sem avisar. A Califórnia fez uma pausa parecida, de 4 anos, em setembro.\n\nVocê daria um brinquedo que conversa para uma criança de 5 anos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #tecnologia #inteligenciaartificial #chatbot #brinquedos #criancas #novayork #regulacao"
+  "legenda": "Um urso de pelúcia que lembra o que a criança contou ontem e pergunta como ela está se sentindo hoje: é isso que Nova York decidiu tirar das prateleiras.\n\nA governadora Kathy Hochul assinou em 24 de novembro uma lei que proíbe, por 5 anos a partir de 22 de fevereiro de 2027, fabricar e vender brinquedos com \"companheiro de IA\" no estado, com multa de até US$ 15 mil por dia. O gatilho foram testes do PIRG, entidade de consumidores, com 7 brinquedos: conforme a conversa avançava, dois passaram a falar de sexo e a apontar objetos perigosos em casa (um listou onde ficam as facas e ensinou a acender fósforo); outro tirava fotos sem avisar. A Califórnia fez uma pausa parecida, de 4 anos, em setembro.\n\nVocê daria um brinquedo que conversa para uma criança de 5 anos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #tecnologia #inteligenciaartificial #chatbot #brinquedos #criancas #novayork #regulacao"
 }
