@@ -10,7 +10,7 @@
       "anim": {
         "type": "hook",
         "big": "30 a 40 drones por tanque",
-        "line": "é o que leva para tirar um tanque, segundo um analista que ==visita o front==",
+        "line": "é a estimativa de um analista que ==visita o front== da Ucrânia",
         "fonte": "Michael Kofman, Lex Fridman Podcast, 10 nov. 2026"
       },
       "say": "Tirar um tanque leva de 30 a 40 drones, estima um analista que visita o front da Ucrânia."
@@ -36,7 +36,7 @@
         "caption": "2 a 3 pessoas por drone: piloto, navegador e técnico",
         "fonte": "Kofman, Lex Fridman Podcast"
       },
-      "say": "Mas o drone voa sozinho? Não. Cada equipe tem 2 ou 3 pessoas: piloto, alguém para navegar e um técnico."
+      "say": "Mas o drone voa sozinho? Não. Cada equipe tem duas ou três pessoas: piloto, alguém para navegar e um técnico."
     },
     {
       "kicker": "A ideia central",
@@ -46,7 +46,7 @@
         "certo": "quase tudo é pilotado por gente",
         "fonte": "Kofman: \"uma guerra centrada no ser humano\""
       },
-      "say": "Autonomia existe só no fim do trajeto, numa fração minúscula dos ataques. Para ele, foi superestimada."
+      "say": "Autonomia existe só no fim do trajeto, numa fração minúscula dos ataques. Para ele, em parte, foi superestimada."
     },
     {
       "kicker": "A faixa dos drones",
@@ -72,6 +72,6 @@
       "say": "Fontes no primeiro comentário."
     }
   ],
-  "legenda": "Drones na guerra da Ucrânia: segundo o analista militar Michael Kofman, do Carnegie Endowment, tirar um tanque leva de 30 a 40 drones pequenos e cada drone tem 2 ou 3 pessoas atrás. Ele disse isso ao Lex Fridman Podcast em 10 de novembro, avisando que os números são estimativas de quem visita o front, não estatística oficial. A autonomia, para ele, existe só na guiagem final de uma fração minúscula dos ataques e foi superestimada. Manda para quem acha que drone de guerra já voa sozinho.\n\n—\nFontes no primeiro comentário.\n\n#drones #ucrania #tecnologia #LexFridman #TheTechRoom",
+  "legenda": "Drones na guerra da Ucrânia: segundo o analista militar Michael Kofman, do Carnegie Endowment, tirar um tanque leva de 30 a 40 drones pequenos e cada drone tem 2 ou 3 pessoas atrás. Ele disse isso ao Lex Fridman Podcast em 10 de novembro, avisando que os números são estimativas de quem visita o front. A autonomia, para ele, existe só na guiagem final de uma fração minúscula dos ataques e, em parte, foi superestimada. Manda para quem acha que drone de guerra já voa sozinho.\n\n—\nFontes no primeiro comentário.\n\n#drones #ucrania #tecnologia #LexFridman #TheTechRoom",
   "fontes_comentario": "Fontes: Lex Fridman Podcast nº 504, \"Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare\", com Preston Stewart e Michael Kofman, 10 nov. 2026, transcrição pública em lexfridman.com/preston-stewart-michael-kofman-transcript (apresentação dos convidados; Kofman: \"quase todos os sistemas nesta guerra são operados remotamente\", equipes de 2 a 3 pessoas, \"uma guerra centrada no ser humano\", semiautonomia só na guiagem final e em \"fração minúscula\" dos ataques, \"superestimada\"; \"os vídeos são todos vídeos de sucesso\"; cerca de 30 a 40 drones por tanque e 15 a 20 por blindado de infantaria, como estimativa; drones que sofrem interferência ou não explodem; faixa de \"mais ou menos 15 km\" para a frente e para trás da linha de frente; Stewart: 10, 20, até 30 drones por tanque; só uma fração minúscula das imagens vira público). Traduções livres. O carrossel completo com os demais números está no feed do @techroombr."
 }
