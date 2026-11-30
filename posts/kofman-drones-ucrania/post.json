@@ -20,7 +20,7 @@
       "rows": [
         {
           "k": "Cargo",
-          "v": "Pesquisador sênior do Carnegie Endowment, centro de estudos em Washington"
+          "v": "Pesquisador sênior do Carnegie Endowment"
         },
         {
           "k": "Área",
@@ -61,16 +61,16 @@
         {
           "big": "2 a 3",
           "label": "pessoas por equipe de drone",
-          "text": "Piloto, alguém para navegar e um técnico que arma o sistema e resolve problemas. \"Não é nem uma relação de um para um\", diz ele. É trabalho \"exaustivo\"."
+          "text": "Piloto, alguém para navegar e um técnico, que arma o sistema. Alguém ainda precisa resolver problemas. \"Não é nem uma relação de um para um\", diz ele. É trabalho \"exaustivo\"."
         },
         {
           "big": "30 a 40",
           "label": "drones para tirar um tanque de combate",
-          "text": "Estimativa de Kofman para a maioria dos casos. Um blindado de infantaria leva de 15 a 20. Parte dos drones sofre interferência, não explode ou fica sem bateria."
+          "text": "Estimativa de Kofman para a maioria dos casos, \"como o Preston disse\". Um blindado de infantaria leva de 15 a 20. Parte dos drones sofre interferência ou não explode."
         }
       ],
       "body": [
-        "Preston Stewart, no mesmo episódio: a ideia de que \"um drone de US$ 300 ou US$ 500 está eliminando um tanque\" é falsa; ele fala em 10, 20, \"acho que até 30\" por tanque (tradução livre)."
+        "Preston Stewart, no mesmo episódio: a ideia de que \"um drone de US$ 300 ou US$ 500 está eliminando um tanque\" é falsa; ele fala em 10, 20, \"acho que até 30\" por tanque, e em drones que sofrem interferência, não detonam ou ficam sem bateria (tradução livre)."
       ]
     },
     {
@@ -79,7 +79,7 @@
       "heading": "Quantos drones pequenos para tirar um veículo de combate",
       "bars": [
         {
-          "name": "Tanque com proteção contra interferência (caso extremo, 2025)",
+          "name": "Tanque com guerra eletrônica, \"ano passado\" (caso extremo)",
           "value": 79,
           "label": "79"
         },
@@ -112,9 +112,9 @@
       "photo": "fotos/kofman-drones-ucrania-2.jpg",
       "caption": "Foto: Leo_Visions / Unsplash",
       "body": [
-        "\"Não existem vídeos de erros\", diz Kofman. Os vídeos de drones \"têm um forte efeito de ancoragem\": quem não está lá não tem como saber a taxa de acerto. Stewart completa que só \"uma fração minúscula\" das imagens vira público, e as falhas não saem (tradução livre).",
-        "Dois dados que ele dá como estimativa: a produção de drones FPV \"provavelmente fica entre 8 e 10 mil por dia\", só de um lado da guerra, e \"centenas de milhares\" são usados por mês. A faixa onde esses drones dominam vai \"mais ou menos 15 km para a frente e para trás da linha de frente\"; os soldados a chamam de \"zona de morte\" (tradução livre).",
-        "O contra-ataque mais comum é a interferência de rádio. Por isso surgiram drones com **fibra óptica**: um fio fino desenrolado do drone até o piloto, que o rádio não alcança. O alcance, estima Kofman, passa de 50 km; o fio pesa e enrosca em árvores. Ele chuta que são \"15% ou menos\" dos drones de ataque táticos."
+        "\"Não existem vídeos de erros\", diz Kofman. Os vídeos de drones \"têm um forte efeito de ancoragem\": quem não está lá não tem como saber a taxa de acerto. Stewart já tinha dito que só \"uma fração minúscula\" das imagens vira público, e as falhas não saem (tradução livre).",
+        "Dois dados que ele dá como estimativa: o uso de drones FPV \"provavelmente fica entre 8 e 10 mil por dia\", só de um lado da guerra, e \"centenas de milhares\" são empregados por mês. A faixa onde esses drones dominam vai \"mais ou menos 15 km para a frente e para trás da linha de frente\"; os soldados a chamam de \"zona de morte\" (tradução livre).",
+        "Stewart diz que a interferência de rádio é \"uma das principais defesas\" contra drones. Por isso surgiram drones com **fibra óptica**: um fio fino desenrolado do drone até o piloto, que o rádio não alcança. Stewart nota que o fio pesa, o que limita carga e distância; Kofman diz que ele prende em árvores e estradas e que o alcance, pela estimativa dele, passa de 50 km. Kofman chuta que são \"15% ou menos\" dos drones de ataque táticos."
       ]
     },
     {
@@ -127,7 +127,7 @@
           "Quase tudo é pilotado por gente; a autonomia real é a guiagem no fim do trajeto, em uma fração minúscula dos ataques.",
           "Um drone raramente basta: dezenas por tanque. O vídeo de um acerto não mostra os erros.",
           "Drones funcionam mal com vento e chuva; na primavera e no outono, a artilharia é o reforço.",
-          "Estatísticas que circulam dizem que drones causam 80% das perdas. Para ele, é a combinação com minas, artilharia e defesas que trava os avanços."
+          "As estatísticas disponíveis mostram que drones causam 80% das perdas, diz ele. Mas o que trava os avanços é a combinação com minas, artilharia e defesas."
         ]
       },
       "b": {
@@ -135,7 +135,7 @@
         "lines": [
           "Ele mesmo diz que a tecnologia e a tática mudam num ciclo \"de três a quatro meses\"; o que é fração minúscula hoje pode não ser em um ano. Ele deixa em aberto se os drones ficarão \"muito mais autônomos\".",
           "Os números são dele, de visitas ao front. Ele avisa: \"odeio dizer que estou inventando esse número\" ao estimar os 15% de fibra óptica.",
-          "No mesmo episódio, Stewart fala em 10 a 30 drones por tanque, uma faixa mais larga e mais baixa que os 30 a 40 de Kofman.",
+          "Os números de drones por tanque variam na própria conversa: Stewart fala em 10, 20, até 30; Kofman, em 30 a 40, e diz que concorda com Stewart. É ordem de grandeza, não medição.",
           "A transcrição é pública, mas o podcast não é fonte revisada por pares. Vale como visão de um analista respeitado, não como dado oficial."
         ]
       },
