@@ -1,0 +1,77 @@
+{
+  "slug": "kofman-drones-ucrania",
+  "style": "caderno",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "voice_rate": "+10%",
+  "captions": true,
+  "scenes": [
+    {
+      "kicker": "Conversa",
+      "anim": {
+        "type": "hook",
+        "big": "30 a 40 drones por tanque",
+        "line": "é o que leva para tirar um tanque, segundo um analista que ==visita o front==",
+        "fonte": "Michael Kofman, Lex Fridman Podcast, 10 nov. 2026"
+      },
+      "say": "Tirar um tanque leva de 30 a 40 drones, estima um analista que visita o front da Ucrânia."
+    },
+    {
+      "kicker": "Por que tantos?",
+      "anim": {
+        "type": "write",
+        "title": "Ninguém filma os erros",
+        "lines": [
+          "parte sofre ==interferência== ou não explode",
+          "os vídeos que viralizam mostram só os ==acertos=="
+        ],
+        "fonte": "Kofman e Stewart, Lex Fridman Podcast"
+      },
+      "say": "Parte sofre interferência ou não explode. E os vídeos que viralizam mostram só os acertos. Ninguém filma os erros."
+    },
+    {
+      "kicker": "Mas...",
+      "anim": {
+        "type": "draw",
+        "svg": "<svg viewBox='0 0 1000 620'><rect x='440' y='150' width='120' height='50' rx='10'/><line x1='440' y1='160' x2='340' y2='110'/><line x1='560' y1='160' x2='660' y2='110'/><line x1='440' y1='190' x2='340' y2='240'/><line x1='560' y1='190' x2='660' y2='240'/><circle cx='320' cy='105' r='40'/><circle cx='680' cy='105' r='40'/><circle cx='320' cy='245' r='40'/><circle cx='680' cy='245' r='40'/><path class='acc' d='M500 200 Q500 320 240 400' stroke-dasharray='14 12'/><circle class='acc' cx='240' cy='430' r='28'/><line class='acc' x1='240' y1='458' x2='240' y2='540'/><line class='acc' x1='240' y1='480' x2='200' y2='520'/><line class='acc' x1='240' y1='480' x2='280' y2='520'/><line class='acc' x1='240' y1='540' x2='210' y2='600'/><line class='acc' x1='240' y1='540' x2='270' y2='600'/><circle cx='400' cy='430' r='28'/><line x1='400' y1='458' x2='400' y2='540'/><line x1='400' y1='480' x2='360' y2='520'/><line x1='400' y1='480' x2='440' y2='520'/><line x1='400' y1='540' x2='370' y2='600'/><line x1='400' y1='540' x2='430' y2='600'/><circle cx='560' cy='430' r='28'/><line x1='560' y1='458' x2='560' y2='540'/><line x1='560' y1='480' x2='520' y2='520'/><line x1='560' y1='480' x2='600' y2='520'/><line x1='560' y1='540' x2='530' y2='600'/><line x1='560' y1='540' x2='590' y2='600'/><text class='acc' x='240' y='395' text-anchor='middle' font-size='26'>piloto</text><text x='400' y='395' text-anchor='middle' font-size='26'>navegador</text><text x='560' y='395' text-anchor='middle' font-size='26'>técnico</text></svg>",
+        "caption": "2 a 3 pessoas por drone: piloto, navegador e técnico",
+        "fonte": "Kofman, Lex Fridman Podcast"
+      },
+      "say": "Mas o drone voa sozinho? Não. Cada equipe tem 2 ou 3 pessoas: piloto, alguém para navegar e um técnico."
+    },
+    {
+      "kicker": "A ideia central",
+      "anim": {
+        "type": "corrige",
+        "errado": "drones autônomos decidem a guerra",
+        "certo": "quase tudo é pilotado por gente",
+        "fonte": "Kofman: \"uma guerra centrada no ser humano\""
+      },
+      "say": "Autonomia existe só no fim do trajeto, numa fração minúscula dos ataques. Para ele, foi superestimada."
+    },
+    {
+      "kicker": "A faixa dos drones",
+      "anim": {
+        "type": "number",
+        "value": 15,
+        "decimals": 0,
+        "prefix": "",
+        "unit": " km",
+        "label": "para a frente e para trás da linha de frente: a faixa onde os drones dominam",
+        "fonte": "Kofman, Lex Fridman Podcast (estimativa)"
+      },
+      "say": "Eles dominam uma faixa de uns 15 quilômetros para cada lado da linha de frente."
+    },
+    {
+      "end": true,
+      "title": "Fontes",
+      "lines": [
+        "Lex Fridman Podcast nº 504, 10 nov. 2026",
+        "Michael Kofman, Carnegie Endowment",
+        "Transcrição pública em lexfridman.com"
+      ],
+      "say": "Fontes no primeiro comentário."
+    }
+  ],
+  "legenda": "Drones na guerra da Ucrânia: segundo o analista militar Michael Kofman, do Carnegie Endowment, tirar um tanque leva de 30 a 40 drones pequenos e cada drone tem 2 ou 3 pessoas atrás. Ele disse isso ao Lex Fridman Podcast em 10 de novembro, avisando que os números são estimativas de quem visita o front, não estatística oficial. A autonomia, para ele, existe só na guiagem final de uma fração minúscula dos ataques e foi superestimada. Manda para quem acha que drone de guerra já voa sozinho.\n\n—\nFontes no primeiro comentário.\n\n#drones #ucrania #tecnologia #LexFridman #TheTechRoom",
+  "fontes_comentario": "Fontes: Lex Fridman Podcast nº 504, \"Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare\", com Preston Stewart e Michael Kofman, 10 nov. 2026, transcrição pública em lexfridman.com/preston-stewart-michael-kofman-transcript (apresentação dos convidados; Kofman: \"quase todos os sistemas nesta guerra são operados remotamente\", equipes de 2 a 3 pessoas, \"uma guerra centrada no ser humano\", semiautonomia só na guiagem final e em \"fração minúscula\" dos ataques, \"superestimada\"; \"os vídeos são todos vídeos de sucesso\"; cerca de 30 a 40 drones por tanque e 15 a 20 por blindado de infantaria, como estimativa; drones que sofrem interferência ou não explodem; faixa de \"mais ou menos 15 km\" para a frente e para trás da linha de frente; Stewart: 10, 20, até 30 drones por tanque; só uma fração minúscula das imagens vira público). Traduções livres. O carrossel completo com os demais números está no feed do @techroombr."
+}
