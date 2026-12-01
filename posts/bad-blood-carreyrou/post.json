@@ -1,0 +1,173 @@
+{
+  "slug": "bad-blood-carreyrou",
+  "categoria": "ESTANTE",
+  "theme": "paper",
+  "display": "serif",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/bad-blood-carreyrou-1.jpg",
+      "title": "O livro da startup de US$ 9 bi cujo exame não funcionava",
+      "dek": "\"Bad Blood\", do jornalista John Carreyrou, conta como a Theranos prometeu a gama inteira de exames de laboratório com uma gota de sangue, foi avaliada em mais de US$ 9 bilhões e desabou quando ele mostrou, no Wall Street Journal, que a tecnologia não funcionava. Saiu no Brasil pela Alta Books em 2019.",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "card",
+      "kicker": "Ficha",
+      "heading": "Uma reportagem que virou livro premiado",
+      "rows": [
+        {
+          "k": "Título",
+          "v": "Bad Blood: fraude bilionária no Vale do Silício (Alta Books, 2019, trad. Alberto Gassul Streicher, 352 p.)"
+        },
+        {
+          "k": "Original",
+          "v": "Bad Blood: Secrets and Lies in a Silicon Valley Startup, Knopf, 21 de maio de 2018, 352 p.; a edição de bolso de 2020 ganhou um posfácio sobre o julgamento e a sentença de Holmes"
+        },
+        {
+          "k": "Autor",
+          "v": "John Carreyrou, 20 anos de repórter no Wall Street Journal, duas vezes vencedor do Pulitzer; pela cobertura da Theranos recebeu os prêmios George Polk e Gerald Loeb"
+        },
+        {
+          "k": "Prêmio",
+          "v": "Livro de Negócios do Ano de 2018, do Financial Times e da McKinsey"
+        },
+        {
+          "k": "Em português",
+          "v": "sim; na livraria consultada, a edição constava como esgotada e sob encomenda"
+        },
+        {
+          "k": "Para quem",
+          "v": "quem quer entender como uma promessa tecnológica sobrevive anos sem o produto existir"
+        }
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "A história",
+      "heading": "Uma gota de sangue e uma avaliação de US$ 9 bilhões",
+      "photo": "fotos/bad-blood-carreyrou-2.jpg",
+      "caption": "Foto: Navy Medicine / Unsplash",
+      "body": [
+        "Elizabeth Holmes fundou a **Theranos** prometendo uma máquina própria capaz de fazer a gama inteira de exames de laboratório a partir de uma única gota de sangue. Em 2014, segundo a editora, ela era vista como a próxima Steve Jobs.",
+        "Investidores como Larry Ellison e Tim Draper entraram; o conselho tinha nomes como Henry Kissinger e George Shultz, segundo a Publishers Weekly. Uma rodada de captação avaliou a empresa em mais de US$ 9 bilhões, e a fatia de Holmes em US$ 4,5 bilhões.",
+        "A rede de farmácias Walgreens ouviu que as máquinas rodavam 192 exames, e elas não rodavam, conta a resenha do Star Tribune. O presidente da rede de supermercados Safeway fez a empresa investir US$ 30 milhões."
+      ]
+    },
+    {
+      "type": "quote",
+      "kicker": "A promessa",
+      "text": "A coisa mais importante que a humanidade já construiu",
+      "who": "Elizabeth Holmes, sobre o aparelho da Theranos, segundo a resenha do Star Tribune (tradução livre)",
+      "body": [
+        "A empresa não tinha o aparelho que prometia, diz a resenha. Segundo a editora, resultados errados colocaram pacientes em perigo, com diagnósticos equivocados e tratamentos desnecessários."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "O que o livro mostra",
+      "heading": "Como a mentira se sustentou por anos",
+      "body": [
+        "Demonstrações falsas para investidores e jornalistas; funcionários afastados com abuso verbal e vigilância dos computadores; advogados do escritório de David Boies ameaçando fontes com processos. É o retrato que a Publishers Weekly faz do livro.",
+        "A editora diz que Holmes e o sócio Sunny Balwani trabalharam para silenciar quem levantava dúvidas. Carreyrou entrevistou mais de 150 pessoas, segundo o Star Tribune.",
+        "A série de reportagens no Wall Street Journal começou em 2015. Depois, a SEC, a comissão de valores mobiliários dos EUA, processou Holmes por uma fraude de anos; ela abriu mão do controle de voto na empresa e pagou uma multa de seis dígitos, informa a Publishers Weekly."
+      ]
+    },
+    {
+      "type": "timeline",
+      "kicker": "Linha do tempo",
+      "heading": "Da capa de revista à estante",
+      "items": [
+        {
+          "when": "2014",
+          "what": "Holmes é vista como \"a próxima Steve Jobs\", segundo a editora"
+        },
+        {
+          "when": "2015",
+          "what": "Carreyrou publica no Wall Street Journal as primeiras reportagens mostrando que a tecnologia não funcionava"
+        },
+        {
+          "when": "maio de 2018",
+          "what": "o livro sai pela Knopf, nos EUA"
+        },
+        {
+          "when": "nov. de 2018",
+          "what": "vence o prêmio de Livro de Negócios do Ano do Financial Times e da McKinsey"
+        },
+        {
+          "when": "2019",
+          "what": "edição brasileira pela Alta Books"
+        },
+        {
+          "when": "2020",
+          "what": "edição de bolso americana com posfácio sobre o julgamento e a sentença de Holmes"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "kicker": "Vale para você?",
+      "heading": "Para quem serve, para quem não serve",
+      "a": {
+        "title": "Serve",
+        "lines": [
+          "Para quem trabalha com startups ou investe nelas: o livro mostra como investidores e parceiros como a Walgreens aceitaram demonstrações e promessas sem ver o exame funcionar.",
+          "Para quem gosta de reportagem investigativa: a Publishers Weekly chama de \"um alerta contundente\" sobre empreendedorismo visionário que dá muito errado (tradução livre).",
+          "Para quem quer discutir até onde vai o \"finja até conseguir\" quando o produto é um exame médico."
+        ]
+      },
+      "b": {
+        "title": "Não serve",
+        "lines": [
+          "Para quem quer o desfecho judicial: a edição brasileira é de 2019; o posfácio sobre o julgamento e a sentença de Holmes está na edição de bolso americana, de 2020.",
+          "Para quem procura explicação técnica de como funcionam os exames de sangue: o livro é sobre pessoas, dinheiro e poder, não sobre bioquímica (opinião nossa).",
+          "Para quem prefere ficção: a história já virou série e podcast, mas o livro é reportagem, com mais de 150 entrevistados."
+        ]
+      }
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três coisas para contar no jantar",
+      "photo": "fotos/bad-blood-carreyrou-3.jpg",
+      "caption": "Foto: Julia Koblitz / Unsplash",
+      "check": [
+        "**O livro:** a reportagem de John Carreyrou, do Wall Street Journal, sobre a Theranos, a startup que prometeu exames completos com uma gota de sangue e valeu mais de US$ 9 bilhões sem ter o aparelho.",
+        "**A ideia central:** uma promessa tecnológica pode sobreviver anos sem produto quando investidores, conselho e parceiros não exigem ver o exame funcionar.",
+        "**Onde achar:** em português pela Alta Books (2019); em inglês, a edição de bolso de 2020 traz o posfácio sobre o julgamento de Holmes."
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "Penguin Random House, página do livro \"Bad Blood\"",
+          "what": "data de publicação (21 mai. 2018), 352 páginas; edição de bolso de 2020 com posfácio; gota de sangue e gama inteira de exames; próxima Steve Jobs em 2014; Ellison e Draper; mais de US$ 9 bilhões e US$ 4,5 bilhões; pacientes em perigo; Holmes e Balwani silenciando dúvidas; prêmio FT/McKinsey 2018; biografia e prêmios do autor"
+        },
+        {
+          "who": "Livraria Martins Fontes Paulista, ficha da edição brasileira",
+          "what": "Alta Books, 1ª edição 2019, tradução de Alberto Gassul Streicher, 352 páginas, ISBN 9788550804538; disponibilidade \"esgotado\" e \"sob encomenda\" na consulta de 1º dez. 2026"
+        },
+        {
+          "who": "Publishers Weekly, resenha de 14 mai. 2018",
+          "what": "avaliação de US$ 9 bilhões; Kissinger e Shultz no conselho; resultados perigosamente imprecisos; demonstrações falsas; abuso verbal e vigilância; advogados de David Boies; processo da SEC, perda do controle de voto e multa; \"bracing cautionary tale\""
+        },
+        {
+          "who": "Star Tribune, resenha de 1º jun. 2018",
+          "what": "\"a coisa mais importante que a humanidade já construiu\"; 192 exames prometidos à Walgreens; US$ 30 milhões da Safeway; mais de 150 entrevistados; reportagens do Journal a partir de 2015"
+        },
+        {
+          "who": "Wikipédia em inglês, verbete do livro, e referências ali listadas",
+          "what": "Knopf como editora original; primeira reportagem de Carreyrou no Wall Street Journal em 16 out. 2015; artigo do Financial Times de 12 nov. 2018 sobre o prêmio"
+        },
+        {
+          "who": "Fotos",
+          "what": "Marco J Haenssgen, Navy Medicine e Julia Koblitz, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "Quando a tecnologia é um exame de sangue, fingir até conseguir custa diagnósticos errados.\n\n\"Bad Blood: fraude bilionária no Vale do Silício\" (Alta Books, 2019) é a reportagem de John Carreyrou, do Wall Street Journal, sobre a Theranos: avaliação acima de US$ 9 bilhões, conselho com nomes como Henry Kissinger e um aparelho que não fazia o que prometia. O livro venceu o prêmio de Livro de Negócios do Ano do Financial Times e da McKinsey em 2018. A edição brasileira é anterior ao posfácio sobre o julgamento de Holmes, que está na edição de bolso americana de 2020.\n\nVocê já viu uma promessa de produto durar mais que o produto?\n\n—\nFontes no último slide.\n\n#livros #estante #theranos #startups #valedosilicio #jornalismo #tecnologia #techroombr"
+}

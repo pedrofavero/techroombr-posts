@@ -1,0 +1,10 @@
+A regra do cobre, pior quanto mais fino, é um dos limites para encolher chips. Um semimetal mediu o contrário.
+
+O estudo de Stanford, publicado na Nature em 25 de novembro, recortou fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura e viu a resistividade cair à medida que a fita encolhia, em temperatura ambiente. Os autores dizem que ainda não é um substituto do cobre: faltam testes de durabilidade, de temperatura e de fabricação em escala. A TSMC, fabricante de chips, tem coautores no artigo.
+
+Você sabia que um chip carrega cerca de 100 km de fio por dentro?
+
+—
+Fontes no último slide.
+
+#chips #semicondutores #ciencia #stanford #nature #materiais #tecnologia #techroombr
