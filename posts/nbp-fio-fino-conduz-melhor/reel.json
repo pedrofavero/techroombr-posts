@@ -1,0 +1,72 @@
+{
+  "slug": "nbp-fio-fino-conduz-melhor",
+  "display": "sans",
+  "accent": "#FFC21A",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "voice_rate": "+10%",
+  "captions": true,
+  "scenes": [
+    {
+      "media": "fotos/nbp-fio-fino-conduz-melhor-1.jpg",
+      "credit": "Foto: Laura Ockel / Unsplash",
+      "anim": {
+        "type": "hook",
+        "kicker": "Estudo · chips",
+        "big": "100 km",
+        "line": "de fio de cobre dentro de um chip. E quanto mais fino, pior conduz.",
+        "fonte": "Stanford Report · nov. 2026 · estudo na Nature"
+      },
+      "say": "Um chip tem cerca de 100 quilômetros de fio de cobre. E o cobre conduz pior quanto mais fino."
+    },
+    {
+      "media": "fotos/nbp-fio-fino-conduz-melhor-2.jpg",
+      "credit": "Foto: Bermix Studio / Unsplash",
+      "kicker": "O problema",
+      "text": "Os fios mais finos são **mais de mil vezes** mais finos que um cabelo. Os elétrons esbarram nas paredes, e a resistência sobe. Fonte: Stanford Report, nov. 2026",
+      "say": "São mais de mil vezes mais finos que um cabelo, e os elétrons esbarram nas paredes."
+    },
+    {
+      "media": "fotos/nbp-fio-fino-conduz-melhor-3.jpg",
+      "credit": "Foto: Guille B / Unsplash",
+      "kicker": "A virada",
+      "text": "Mas um **semimetal**, o fosfeto de nióbio, fez o contrário: ficou ==menos resistivo== quanto mais estreita a fita. Fonte: Nature, 25 nov. 2026",
+      "say": "Mas um semimetal, o fosfeto de nióbio, fez o contrário: ficou menos resistivo quanto mais estreita a fita."
+    },
+    {
+      "media": "fotos/nbp-fio-fino-conduz-melhor-1.jpg",
+      "credit": "Foto: Laura Ockel / Unsplash",
+      "kicker": "O que foi medido",
+      "anim": {
+        "type": "number",
+        "value": 6,
+        "decimals": 0,
+        "prefix": "5 a ",
+        "unit": " nm",
+        "label": "de largura: as fitas mais estreitas, com 1,5 nm de espessura, medidas em temperatura ambiente",
+        "fonte": "Stanford Report · nov. 2026"
+      },
+      "say": "As fitas mais estreitas tinham 5 a 6 nanômetros. A corrente corre pela superfície e pelas bordas.",
+      "hold": 0.6
+    },
+    {
+      "media": "fotos/nbp-fio-fino-conduz-melhor-2.jpg",
+      "credit": "Foto: Bermix Studio / Unsplash",
+      "kicker": "A ressalva",
+      "text": "\"Não chegamos a um cobre melhor de imediato\", diz Eric Pop, de Stanford. Faltam testes de **durabilidade** e de **fabricação**. Fonte: Stanford Report, nov. 2026",
+      "say": "Ainda não é um cobre melhor, diz o autor. Faltam testes de durabilidade e de fabricação.",
+      "hold": 0.6
+    },
+    {
+      "end": true,
+      "title": "Fontes",
+      "lines": [
+        "Su, Alaei, Friðriksdóttir e outros, Nature 659, 25 nov. 2026",
+        "Stanford Report, \"Tiny wires could make computer chips more efficient\", nov. 2026",
+        "Khan e outros, Science, 2025 (arXiv 2409.17337)"
+      ],
+      "say": "Fontes no primeiro comentário."
+    }
+  ],
+  "legenda": "Um fio que conduz melhor quanto mais fino: fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura ficaram menos resistivas à medida que encolheram, segundo um estudo de Stanford publicado na Nature em 25 de novembro.\n\nO cobre faz o contrário: quanto mais fino o fio, mais os elétrons esbarram nas paredes e mais a resistência sobe. No semimetal, a corrente corre pela superfície e pelas bordas. É um resultado de laboratório, medido em temperatura ambiente; faltam testes de durabilidade, de temperatura e de compatibilidade com a fabricação industrial, e a TSMC, fabricante de chips, tem coautores no artigo.\n\nManda para quem acha que chip é só silício.\n\n—\nFontes no primeiro comentário.\n\n#chips #semicondutores #ciencia #stanford #tecnologia",
+  "fontes_comentario": "Fontes: Su, Alaei, Friðriksdóttir e outros, \"Unconventional resistivity reduction in NbP semimetal nanoribbons\", Nature 659, p. 979-986, 25 nov. 2026 (resumo na edição de 26 nov.: resistividade cai com a largura, ao contrário do cobre; nanofabricação compatível com a indústria); Stanford Report, \"Tiny wires could make computer chips more efficient\", nov. 2026: cerca de 100 km de cobre por chip, fios mais de mil vezes mais finos que um cabelo, fitas de 5 a 6 nm de largura por 1,5 nm de espessura, temperatura ambiente, condução pela superfície e pelas bordas, citação de Eric Pop, próximos passos e financiamento; Interesting Engineering (Neetika Walter), 25 nov. 2026; Khan, Ramdas, Lindgren e outros, \"Surface conduction and reduced electrical resistivity in ultrathin noncrystalline NbP semimetal\", Science, 2025 (doi 10.1126/science.adq7096; arXiv 2409.17337); Physics World (Isabelle Dumé), 13 jan. 2025. Fotos: Laura Ockel, Bermix Studio e Guille B, via Unsplash."
+}
