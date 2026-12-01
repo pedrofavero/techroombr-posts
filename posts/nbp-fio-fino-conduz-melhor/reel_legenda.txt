@@ -1,0 +1,10 @@
+Um fio que conduz melhor quanto mais fino: fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura ficaram menos resistivas à medida que encolheram, segundo um estudo de Stanford publicado na Nature em 25 de novembro.
+
+O cobre faz o contrário: quanto mais fino o fio, mais os elétrons esbarram nas paredes e mais a resistência sobe. No semimetal, a corrente corre pela superfície e pelas bordas. É um resultado de laboratório, medido em temperatura ambiente; faltam testes de durabilidade, de temperatura e de compatibilidade com a fabricação industrial, e a TSMC, fabricante de chips, tem coautores no artigo.
+
+Manda para quem acha que chip é só silício.
+
+—
+Fontes no primeiro comentário.
+
+#chips #semicondutores #ciencia #stanford #tecnologia
