@@ -21,7 +21,7 @@
       "caption": "Foto: Bermix Studio / Unsplash",
       "body": [
         "Um ==chip== é uma pastilha de silício com bilhões de transistores, os interruptores minúsculos que fazem as contas. Para ligá-los uns aos outros, o chip carrega cerca de 100 km de fio de cobre, segundo a Universidade Stanford. Os fios mais finos são mais de mil vezes mais finos que um fio de cabelo.",
-        "O cobre conduz principalmente pelo miolo. Quando o fio encolhe, os elétrons passam a esbarrar nas paredes, e isso aparece como mais ==resistência==: mais energia vira calor e o sinal demora mais para chegar.",
+        "O cobre conduz principalmente pelo miolo. Quando o fio encolhe, os elétrons passam a esbarrar nas paredes, e isso aparece como mais ==resistência==: o fio fica menos eficiente, segundo Stanford.",
         "O professor Eric Pop, de Stanford, autor sênior do estudo, compara a um cano que vira canudo: as paredes, mais ásperas em proporção, atrapalham o fluxo."
       ]
     },
@@ -32,7 +32,7 @@
       "body": [
         "O fosfeto de nióbio (NbP) é um ==semimetal topológico==: um material em que parte da corrente viaja pela superfície e pelas bordas, não pelo centro. Quando a fita tem poucos nanômetros de largura, superfícies e bordas respondem por uma fatia maior do fluxo.",
         "Nessas superfícies os elétrons ricocheteiam menos, por um efeito chamado ==travamento spin-momento==, explica Stanford. Na prática, diz Pop, as paredes ficam \"eletricamente mais escorregadias\" nas dimensões pequenas (tradução livre).",
-        "O mesmo grupo já tinha visto o efeito em filmes finos, num artigo na Science em 2025: um filme de NbP com 1,5 nanômetro de espessura tinha resistividade de cerca de 34 microohm-centímetro em temperatura ambiente, contra cerca de 100 nos metais convencionais da mesma espessura. O estudo novo recorta esses filmes em fitas estreitas."
+        "Um grupo com Pop entre os autores já tinha medido o efeito em filmes finos, num artigo na Science em 2025: um filme de NbP com 1,5 nanômetro de espessura tinha resistividade de cerca de 34 microohm-centímetro em temperatura ambiente, contra cerca de 100, valor típico dos metais convencionais na mesma espessura. O estudo novo mede fitas estreitas recortadas de filmes de NbP."
       ]
     },
     {
@@ -63,7 +63,7 @@
       "heading": "Resistividade a 1,5 nm de espessura (filmes, Science, 2025)",
       "bars": [
         {
-          "name": "Metais convencionais, como o cobre",
+          "name": "Metais convencionais (valor típico)",
           "value": 100,
           "label": "~100",
           "other": true
@@ -74,9 +74,9 @@
           "label": "~34"
         }
       ],
-      "note": "Em microohm-centímetro, em temperatura ambiente; quanto menor, melhor conduz. Valores do resumo do artigo de Khan, Pop e colegas (Science, 2025; preprint no arXiv). A resistividade do filme fino era até 6 vezes menor que a do NbP em bloco.",
+      "note": "Em microohm-centímetro, em temperatura ambiente; quanto menor, melhor conduz. Valores do resumo do artigo de Khan, Pop e colegas (Science, 2025; preprint no arXiv); o Physics World diz que esses filmes conduzem melhor que o cobre na mesma espessura. A resistividade do filme fino era até 6 vezes menor que a do NbP em bloco.",
       "body": [
-        "O artigo novo, na Nature, mede fitas estreitas, não filmes, e relata que a resistividade cai conforme a largura encolhe. Os valores exatos das fitas estão no artigo, que tem acesso pago."
+        "O artigo novo, na Nature, mede fitas estreitas, não filmes, e relata que a resistividade cai conforme a largura encolhe. Os valores exatos das fitas estão no artigo."
       ]
     },
     {
@@ -98,7 +98,7 @@
         },
         {
           "k": "Financiamento",
-          "v": "Stanford SystemX Alliance, NSF, Força Aérea dos EUA, Departamento de Energia dos EUA, Fundação de Ciência de Israel e Penn State"
+          "v": "Stanford SystemX Alliance, NSF, Escritório de Pesquisa Científica da Força Aérea dos EUA, Departamento de Energia dos EUA, Fundação de Ciência de Israel e Penn State"
         },
         {
           "k": "Interesses",
@@ -129,7 +129,7 @@
       "check": [
         "**O problema:** um chip tem cerca de 100 km de fio de cobre, e o cobre conduz pior quanto mais fino, porque os elétrons esbarram nas paredes.",
         "**O achado:** fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura ficaram menos resistivas à medida que encolheram, em temperatura ambiente, porque a corrente corre pela superfície e pelas bordas.",
-        "**A ressalva:** é um resultado de laboratório, com fitas imperfeitas; durabilidade, temperatura e fabricação em escala ainda não foram testadas. Uma fabricante de chips, a TSMC, participa do artigo."
+        "**A ressalva:** é um resultado de laboratório, com fitas imperfeitas; durabilidade, temperatura e compatibilidade com a fabricação industrial ainda vão ser testadas. Uma fabricante de chips, a TSMC, participa do artigo."
       ]
     },
     {
@@ -145,7 +145,7 @@
         },
         {
           "who": "Interesting Engineering (Neetika Walter), 25 nov. 2026",
-          "what": "ainda não pronto para substituir o cobre; condução pouco sensível a imperfeições"
+          "what": "ainda não pronto para substituir o cobre em processadores comerciais; a equipe relata condução pouco sensível a imperfeições"
         },
         {
           "who": "Khan, Ramdas, Lindgren e outros, Science, 2025 (doi 10.1126/science.adq7096; arXiv 2409.17337)",
@@ -162,5 +162,5 @@
       ]
     }
   ],
-  "legenda": "A regra do cobre, pior quanto mais fino, é um dos limites para encolher chips. Um semimetal mediu o contrário.\n\nO estudo de Stanford, publicado na Nature em 25 de novembro, recortou fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura e viu a resistividade cair à medida que a fita encolhia, em temperatura ambiente. Os autores dizem que ainda não é um substituto do cobre: faltam testes de durabilidade, de temperatura e de fabricação em escala. A TSMC, fabricante de chips, tem coautores no artigo.\n\nVocê sabia que um chip carrega cerca de 100 km de fio por dentro?\n\n—\nFontes no último slide.\n\n#chips #semicondutores #ciencia #stanford #nature #materiais #tecnologia #techroombr"
+  "legenda": "A regra do cobre, pior quanto mais fino, é um dos limites para encolher chips. Um semimetal mediu o contrário.\n\nO estudo de Stanford, publicado na Nature em 25 de novembro, recortou fitas de fosfeto de nióbio com 5 a 6 nanômetros de largura e viu a resistividade cair à medida que a fita encolhia, em temperatura ambiente. \"Não chegamos a um cobre melhor de imediato\", diz o autor sênior, Eric Pop. Segundo a equipe, faltam testes de durabilidade, de temperatura e de compatibilidade com a fabricação industrial. A TSMC, fabricante de chips, tem coautores no artigo.\n\nVocê sabia que um chip carrega cerca de 100 km de fio por dentro?\n\n—\nFontes no último slide.\n\n#chips #semicondutores #ciencia #stanford #nature #materiais #tecnologia #techroombr"
 }

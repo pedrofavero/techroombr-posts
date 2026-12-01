@@ -10,7 +10,7 @@
       "type": "cover",
       "photo": "fotos/bad-blood-carreyrou-1.jpg",
       "title": "O livro da startup de US$ 9 bi cujo exame não funcionava",
-      "dek": "\"Bad Blood\", do jornalista John Carreyrou, conta como a Theranos prometeu a gama inteira de exames de laboratório com uma gota de sangue, foi avaliada em mais de US$ 9 bilhões e desabou quando ele mostrou, no Wall Street Journal, que a tecnologia não funcionava. Saiu no Brasil pela Alta Books em 2019.",
+      "dek": "\"Bad Blood\", do jornalista John Carreyrou, conta como a Theranos prometeu a gama inteira de exames de laboratório com uma gota de sangue e foi avaliada em mais de US$ 9 bilhões. Em 2015, ele mostrou no Wall Street Journal que a tecnologia não funcionava. Saiu no Brasil pela Alta Books em 2019.",
       "swipe": "arraste →"
     },
     {
@@ -36,7 +36,7 @@
         },
         {
           "k": "Em português",
-          "v": "sim; na livraria consultada, a edição constava como esgotada e sob encomenda"
+          "v": "sim; na livraria consultada, a edição constava como esgotada"
         },
         {
           "k": "Para quem",
@@ -52,8 +52,8 @@
       "caption": "Foto: Navy Medicine / Unsplash",
       "body": [
         "Elizabeth Holmes fundou a **Theranos** prometendo uma máquina própria capaz de fazer a gama inteira de exames de laboratório a partir de uma única gota de sangue. Em 2014, segundo a editora, ela era vista como a próxima Steve Jobs.",
-        "Investidores como Larry Ellison e Tim Draper entraram; o conselho tinha nomes como Henry Kissinger e George Shultz, segundo a Publishers Weekly. Uma rodada de captação avaliou a empresa em mais de US$ 9 bilhões, e a fatia de Holmes em US$ 4,5 bilhões.",
-        "A rede de farmácias Walgreens ouviu que as máquinas rodavam 192 exames, e elas não rodavam, conta a resenha do Star Tribune. O presidente da rede de supermercados Safeway fez a empresa investir US$ 30 milhões."
+        "Investidores como Larry Ellison e Tim Draper entraram; o conselho tinha nomes como Henry Kissinger e George Shultz, segundo a Publishers Weekly. Uma rodada de captação avaliou a empresa em mais de US$ 9 bilhões, e o patrimônio estimado de Holmes chegou a US$ 4,5 bilhões.",
+        "A rede de farmácias Walgreens ouviu que as máquinas rodavam 192 exames, e elas não rodavam, conta a resenha do Star Tribune. A rede de supermercados Safeway, sob o CEO Steve Burd, investiu US$ 30 milhões."
       ]
     },
     {
@@ -70,9 +70,9 @@
       "kicker": "O que o livro mostra",
       "heading": "Como a mentira se sustentou por anos",
       "body": [
-        "Demonstrações falsas para investidores e jornalistas; funcionários afastados com abuso verbal e vigilância dos computadores; advogados do escritório de David Boies ameaçando fontes com processos. É o retrato que a Publishers Weekly faz do livro.",
+        "Demonstrações falsas para investidores e jornalistas; funcionários afastados com abuso verbal e vigilância dos computadores; advogados da Theranos, liderados por David Boies, ameaçando fontes com processos. É o retrato que a Publishers Weekly faz do livro.",
         "A editora diz que Holmes e o sócio Sunny Balwani trabalharam para silenciar quem levantava dúvidas. Carreyrou entrevistou mais de 150 pessoas, segundo o Star Tribune.",
-        "A série de reportagens no Wall Street Journal começou em 2015. Depois, a SEC, a comissão de valores mobiliários dos EUA, processou Holmes por uma fraude de anos; ela abriu mão do controle de voto na empresa e pagou uma multa de seis dígitos, informa a Publishers Weekly."
+        "A série de reportagens no Wall Street Journal começou em 2015. A SEC, a comissão de valores mobiliários dos EUA, processou Holmes por uma fraude de anos; ela foi obrigada a abrir mão do controle de voto na empresa e a pagar uma multa de seis dígitos, informa a Publishers Weekly."
       ]
     },
     {
@@ -113,7 +113,7 @@
       "a": {
         "title": "Serve",
         "lines": [
-          "Para quem trabalha com startups ou investe nelas: o livro mostra como investidores e parceiros como a Walgreens aceitaram demonstrações e promessas sem ver o exame funcionar.",
+          "Para quem trabalha com startups ou investe nelas: o livro mostra como investidores foram enganados com demonstrações falsas e como a Walgreens ouviu promessas de exames que as máquinas não faziam.",
           "Para quem gosta de reportagem investigativa: a Publishers Weekly chama de \"um alerta contundente\" sobre empreendedorismo visionário que dá muito errado (tradução livre).",
           "Para quem quer discutir até onde vai o \"finja até conseguir\" quando o produto é um exame médico."
         ]
@@ -121,7 +121,7 @@
       "b": {
         "title": "Não serve",
         "lines": [
-          "Para quem quer o desfecho judicial: a edição brasileira é de 2019; o posfácio sobre o julgamento e a sentença de Holmes está na edição de bolso americana, de 2020.",
+          "Para quem quer o desfecho judicial: a edição brasileira é de 2019, anterior à edição de bolso americana de 2020, que ganhou o posfácio sobre o julgamento e a sentença de Holmes.",
           "Para quem procura explicação técnica de como funcionam os exames de sangue: o livro é sobre pessoas, dinheiro e poder, não sobre bioquímica (opinião nossa).",
           "Para quem prefere ficção: a história já virou série e podcast, mas o livro é reportagem, com mais de 150 entrevistados."
         ]
@@ -160,7 +160,7 @@
         },
         {
           "who": "Wikipédia em inglês, verbete do livro, e referências ali listadas",
-          "what": "Knopf como editora original; primeira reportagem de Carreyrou no Wall Street Journal em 16 out. 2015; artigo do Financial Times de 12 nov. 2018 sobre o prêmio"
+          "what": "Knopf como editora original; reportagem de Carreyrou no Wall Street Journal de 16 out. 2015; artigo do Financial Times de 12 nov. 2018 sobre o prêmio; série e podcast"
         },
         {
           "who": "Fotos",
@@ -169,5 +169,5 @@
       ]
     }
   ],
-  "legenda": "Quando a tecnologia é um exame de sangue, fingir até conseguir custa diagnósticos errados.\n\n\"Bad Blood: fraude bilionária no Vale do Silício\" (Alta Books, 2019) é a reportagem de John Carreyrou, do Wall Street Journal, sobre a Theranos: avaliação acima de US$ 9 bilhões, conselho com nomes como Henry Kissinger e um aparelho que não fazia o que prometia. O livro venceu o prêmio de Livro de Negócios do Ano do Financial Times e da McKinsey em 2018. A edição brasileira é anterior ao posfácio sobre o julgamento de Holmes, que está na edição de bolso americana de 2020.\n\nVocê já viu uma promessa de produto durar mais que o produto?\n\n—\nFontes no último slide.\n\n#livros #estante #theranos #startups #valedosilicio #jornalismo #tecnologia #techroombr"
+  "legenda": "Quando a tecnologia é um exame de sangue, fingir até conseguir custa diagnósticos errados.\n\n\"Bad Blood: fraude bilionária no Vale do Silício\" (Alta Books, 2019) é a reportagem de John Carreyrou, do Wall Street Journal, sobre a Theranos: avaliação acima de US$ 9 bilhões, conselho com nomes como Henry Kissinger e um aparelho que não fazia o que prometia. O livro venceu o prêmio de Livro de Negócios do Ano do Financial Times e da McKinsey em 2018. A edição brasileira é de 2019; a edição de bolso americana de 2020 ganhou um posfácio sobre o julgamento e a sentença de Holmes.\n\nVocê já viu uma promessa de produto durar mais que o produto?\n\n—\nFontes no último slide.\n\n#livros #estante #theranos #startups #valedosilicio #jornalismo #tecnologia #techroombr"
 }
