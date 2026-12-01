@@ -1,10 +1,10 @@
-semelhança roteiro x áudio: 98.9%
+semelhança roteiro x áudio: 100.0%
 números do roteiro: 100, 5, 6
 números ouvidos:    100, 5, 6
 números: todos ouvidos
 
 ROTEIRO:
-Um chip tem cerca de 100 quilômetros de fio de cobre. E o cobre conduz pior quanto mais fino. São mais de mil vezes mais finos que um cabelo, e os elétrons esbarram nas paredes. Mas um semimetal, o fosfeto de nióbio, fez o contrário: ficou menos resistivo quanto mais estreita a fita. As fitas mais estreitas tinham 5 a 6 nanômetros. A corrente corre pela superfície e pelas bordas. Ainda não é um cobre melhor, diz o autor. Faltam testes de durabilidade e de fabricação. Fontes no primeiro comentário.
+Um chip tem cerca de 100 quilômetros de fio de cobre. E o cobre conduz pior quanto mais fino. Os mais finos são mais de mil vezes mais finos que um cabelo, e os elétrons esbarram nas paredes. Mas um semimetal, o fosfeto de nióbio, fez o contrário: ficou menos resistivo quanto mais estreita a fita. As fitas mais estreitas tinham 5 a 6 nanômetros de largura. A corrente corre pela superfície e pelas bordas. Ainda não é um cobre melhor, diz o autor. Faltam testes de durabilidade e de fabricação. Fontes no primeiro comentário.
 
 OUVIDO:
-Um chip tem cerca de 100 quilômetros de fio de cobre e o cobre conduz pior quanto mais fino. São mais de mil vezes mais finos que um cabelo e os elétrons esbarram nas paredes. Mas um semimetal, o fosfeto de nióbio, fez o contrário, ficou menos resistivo quanto mais estreita a fita. As fitas mais estreitas tinham 5 a 6 nanômetros, a corrente corre pela superfície e pelas bordas. Ainda não é um cobre melhor, diz o autor, faltam testes de durabilidade e de fabricação. Fiz no primeiro comentário.
+Um chip tem cerca de 100 quilômetros de fio de cobre e o cobre conduz pior quanto mais fino. Os mais finos são mais de mil vezes mais finos que um cabelo e os elétrons esbarram nas paredes. Mas um semimetal, o fosfeto de nióbio, fez o contrário, ficou menos resistivo quanto mais estreita a fita. As fitas mais estreitas tinham 5 a 6 nanômetros de largura. A corrente corre pela superfície e pelas bordas. Ainda não é um cobre melhor, diz o autor. Faltam testes de durabilidade e de fabricação. Fontes no primeiro comentário.
