@@ -13,7 +13,7 @@
         "type": "hook",
         "kicker": "Estudo · chips",
         "big": "100 km",
-        "line": "de fio de cobre dentro de um chip. E quanto mais fino, pior conduz.",
+        "line": "de fio de cobre, aproximadamente, dentro de um chip. E quanto mais fino, pior conduz.",
         "fonte": "Stanford Report · nov. 2026 · estudo na Nature"
       },
       "say": "Um chip tem cerca de 100 quilômetros de fio de cobre. E o cobre conduz pior quanto mais fino."
@@ -23,7 +23,7 @@
       "credit": "Foto: Bermix Studio / Unsplash",
       "kicker": "O problema",
       "text": "Os fios mais finos são **mais de mil vezes** mais finos que um cabelo. Os elétrons esbarram nas paredes, e a resistência sobe. Fonte: Stanford Report, nov. 2026",
-      "say": "São mais de mil vezes mais finos que um cabelo, e os elétrons esbarram nas paredes."
+      "say": "Os mais finos são mais de mil vezes mais finos que um cabelo, e os elétrons esbarram nas paredes."
     },
     {
       "media": "fotos/nbp-fio-fino-conduz-melhor-3.jpg",
@@ -45,7 +45,7 @@
         "label": "de largura: as fitas mais estreitas, com 1,5 nm de espessura, medidas em temperatura ambiente",
         "fonte": "Stanford Report · nov. 2026"
       },
-      "say": "As fitas mais estreitas tinham 5 a 6 nanômetros. A corrente corre pela superfície e pelas bordas.",
+      "say": "As fitas mais estreitas tinham 5 a 6 nanômetros de largura. A corrente corre pela superfície e pelas bordas.",
       "hold": 0.6
     },
     {
