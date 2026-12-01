@@ -12,8 +12,8 @@
       "anim": {
         "type": "hook",
         "kicker": "Estudo · chips",
-        "big": "100 km",
-        "line": "de fio de cobre, aproximadamente, dentro de um chip. E quanto mais fino, pior conduz.",
+        "big": "~100 km",
+        "line": "de fio de cobre dentro de um chip. E quanto mais fino, pior conduz.",
         "fonte": "Stanford Report · nov. 2026 · estudo na Nature"
       },
       "say": "Um chip tem cerca de 100 quilômetros de fio de cobre. E o cobre conduz pior quanto mais fino."
