@@ -160,7 +160,7 @@
         },
         {
           "who": "Analog Devices, nota de aplicação AN-2554, \"Step Counting Using the ADXL367\" (analog.com)",
-          "what": "Oito passos consecutivos; 50 Hz; acerto médio de 97,4% e 94,3% no pior caso; tabela do teste com uma pessoa, chip no pulso"
+          "what": "Oito passos consecutivos; 50 Hz; acerto médio de 97,4% e 94,3% no teste com pior resultado; tabela do teste com uma pessoa, chip no pulso"
         },
         {
           "who": "STMicroelectronics, blog, \"A Pedometer in ST's MEMS: Make Every Step Count by Choosing the Ones That Count\", 25 jan. 2017",

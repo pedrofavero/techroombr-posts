@@ -96,7 +96,7 @@
       "kicker": "Quem vende",
       "big": "70",
       "unit": "%",
-      "label": "é a fatia, \"quase 70%\", das vendas mundiais de robôs de quatro patas que cabe a modelos chineses, segundo o governo da China",
+      "label": "é a fatia aproximada (\"quase 70%\", nas palavras da AP) das vendas mundiais de robôs de quatro patas que cabe a modelos chineses, segundo o governo da China",
       "body": [
         "O número, de julho, é do Escritório de Informação do Conselho de Estado chinês, citado pela AP. A agência diz que a China lidera a produção de robôs avançados em escala, com fábricas rápidas, preços competitivos e subsídios estatais.",
         "A Unitree tem mais de 40% da receita no exterior, segundo a AP. Suas ações caíram mais de 8% na terça (1º); as da UBTech, mais de 3%. A UBTech afirmou que, por ora, não vê impacto direto no negócio. A Unitree não respondeu à agência."
@@ -112,7 +112,8 @@
           "A regra vale a partir de 29 de dezembro de 2026",
           "É licença, não proibição: o governo diz que aprovará pedidos dentro das regras",
           "Robô de 1 ou 2 pernas que não possa virar um item controlado fica de fora; para a AP, humanoides \"em geral\" não são afetados",
-          "Software e tecnologia de qualquer robô com pernas entram, não só dos grandes"
+          "Software e tecnologia de qualquer robô com pernas entram, não só dos grandes",
+          "A lista oficial de itens de uso dual será atualizada em 29 de dezembro para incluir esses códigos"
         ]
       },
       "b": {
@@ -120,7 +121,7 @@
         "lines": [
           "Quantos pedidos serão aprovados, e em quanto tempo",
           "Quais modelos de cada empresa cruzam a régua",
-          "O que mais vai entrar: o governo diz que a lista de itens de uso dual será atualizada quando a regra entrar em vigor",
+          "Como as alfândegas de outros países e os compradores vão lidar com a declaração de uso dual na prática",
           "O efeito nos preços para quem compra robôs no exterior"
         ]
       }
