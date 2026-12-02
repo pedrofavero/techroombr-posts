@@ -19,7 +19,7 @@
       "kicker": "Por dentro",
       "anim": {
         "type": "draw",
-        "svg": "<svg viewBox='0 0 900 420'><rect x='60' y='40' width='780' height='340' rx='20'/><text x='80' y='80'>chip acelerômetro</text><line x1='130' y1='150' x2='130' y2='290'/><line x1='770' y1='150' x2='770' y2='290'/><path d='M130 220 l25 -22 l30 44 l30 -44 l30 44 l30 -44 l30 44 l25 -22'/><path d='M770 220 l-25 -22 l-30 44 l-30 -44 l-30 44 l-30 -44 l-30 44 l-25 -22'/><rect class='acc' x='330' y='165' width='240' height='110' rx='10'/><text class='acc' x='395' y='228'>massa</text><line x1='350' y1='330' x2='550' y2='330'/><text x='580' y='338'>placa fixa</text><path class='acc' d='M450 120 l0 -40 M435 95 l15 -15 l15 15'/><text x='180' y='340'>mola</text><text x='660' y='340'>mola</text></svg>",
+        "svg": "<svg viewBox='0 0 900 420'><rect x='60' y='40' width='780' height='340' rx='20'/><text x='80' y='80'>chip acelerômetro</text><line x1='130' y1='150' x2='130' y2='290'/><line x1='770' y1='150' x2='770' y2='290'/><path d='M130 220 l25 -22 l30 44 l30 -44 l30 44 l30 -44 l30 44 l25 -22'/><path d='M770 220 l-25 -22 l-30 44 l-30 -44 l-30 44 l-30 -44 l-30 44 l-25 -22'/><text x='180' y='170'>mola</text><text x='640' y='170'>mola</text><rect class='acc' x='330' y='165' width='240' height='110' rx='10'/><text class='acc' x='395' y='228'>massa</text><path class='acc' d='M450 150 l0 -40 M435 125 l15 -15 l15 15'/><line x1='350' y1='320' x2='550' y2='320'/><text x='380' y='358'>placa fixa</text></svg>",
         "caption": "uma massa presa por molas; a cada tranco, ela se mexe e a distância até a placa muda",
         "fonte": "STMicroelectronics, \"How does a MEMS sensor work?\""
       },
