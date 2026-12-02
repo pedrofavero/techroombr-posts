@@ -1,0 +1,165 @@
+{
+  "slug": "china-robos-licenca-exportacao",
+  "categoria": "NOTÍCIA",
+  "theme": "night",
+  "display": "sans",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/china-robos-licenca-exportacao-1.jpg",
+      "title": "China vai exigir licença para exportar robôs com pernas",
+      "dek": "A partir de 29 de dezembro, robôs de quatro patas que pulam 60 cm ou andam a 20 km/h só saem do país com autorização do governo. Também entram na lista juntas, softwares e dez tecnologias. O motivo declarado: uso militar.",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "card",
+      "kicker": "O que aconteceu",
+      "heading": "Um comunicado conjunto, na noite de segunda",
+      "rows": [
+        {
+          "k": "Quem",
+          "v": "Ministério do Comércio e Administração-Geral de Alfândegas da China"
+        },
+        {
+          "k": "O quê",
+          "v": "Comunicado nº 63 de 2026: controle de exportação de robôs com pernas e itens ligados a eles"
+        },
+        {
+          "k": "Quando",
+          "v": "Publicado em 30 de novembro; vale a partir de 29 de dezembro de 2026"
+        },
+        {
+          "k": "Como",
+          "v": "Licença de exportação, não proibição. Pedidos \"que atendam às exigências\" serão aprovados, diz o governo"
+        },
+        {
+          "k": "Fonte",
+          "v": "Texto oficial reproduzido por Xinhua e The Paper; cobertura da AP"
+        }
+      ],
+      "body": [
+        "**Controle de exportação** é a regra que obriga uma empresa a pedir autorização ao governo antes de vender certo produto para fora do país. Pelo texto oficial, quem exporta declara que o item é de uso dual; se a declaração gerar dúvida, a alfândega segura a carga até conferir."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Por quê",
+      "heading": "\"Reconhecimento e desativação de explosivos\"",
+      "photo": "fotos/china-robos-licenca-exportacao-3.jpg",
+      "caption": "Foto: Mika Baumeister / Unsplash",
+      "body": [
+        "O porta-voz do Ministério do Comércio disse que esses itens \"podem ser usados em áreas militares, como reconhecimento e desativação de explosivos\" e têm \"características claras de uso dual\" (tradução livre, via Xinhua). **Uso dual** é o termo para tecnologia que serve tanto a civis quanto a militares.",
+        "O governo diz que a medida protege \"a segurança e os interesses nacionais\" e cumpre obrigações internacionais de não proliferação, e que avisou outros países antes, por canais de diálogo sobre controle de exportação (The Paper).",
+        "Para Rui Ma, fundadora da Tech Buzz China, a robótica \"está sendo tratada cada vez mais como tecnologia estratégica, ao lado de semicondutores e IA\" (tradução livre, à AP)."
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "A régua",
+      "heading": "Basta cumprir um critério para precisar de licença",
+      "cells": [
+        {
+          "big": "60",
+          "unit": " cm",
+          "label": "de pulo",
+          "text": "Robô com pernas que salta 60 cm ou mais entra na lista. Para o robô com rodas nas pernas, a régua é 100 cm"
+        },
+        {
+          "big": "20",
+          "unit": " km/h",
+          "label": "de velocidade",
+          "text": "Velocidade máxima de 20 km/h ou mais. Para o de rodas nas pernas, 25 km/h"
+        }
+      ],
+      "body": [
+        "Os outros critérios para robôs com pernas: peso de 80 kg ou mais com bateria (65 kg sem), funcionar a 55 °C ou mais ou a -30 °C ou menos, ter rádio ou comunicação por satélite, autonomia de 15 km ou mais e subir degraus de 30 cm ou mais. Qualquer um deles basta, segundo o texto do comunicado reproduzido pela The Paper."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "O que mais entra",
+      "heading": "Juntas, softwares e dez tecnologias",
+      "body": [
+        "A lista não para no robô pronto. Pelo texto oficial, também precisam de licença:"
+      ],
+      "bullets": [
+        "**Juntas integradas** feitas para esses robôs (motor, redutor, sensor de posição e controlador num módulo), quando o torque passa de 200 newton-metro e de 100 newton-metro por quilo.",
+        "**Quatro tipos de software** para qualquer robô com pernas: sistema operacional, simulador virtual, plataforma nuvem-borda-dispositivo e sistema de coleta de dados e treino de modelos.",
+        "**Dez tecnologias**, como projeto de braço robótico, mão destra, juntas flexíveis, sensores, controle de movimento, navegação e coordenação de enxames.",
+        "**Ficam de fora** robôs de uma ou duas pernas que não possam ser montados num item controlado, e o controle de movimento usado em pesquisa básica."
+      ]
+    },
+    {
+      "type": "stat",
+      "kicker": "Quem vende",
+      "big": "70",
+      "unit": "%",
+      "label": "das vendas mundiais de robôs de quatro patas são de modelos chineses, segundo o governo da China",
+      "body": [
+        "O número, de julho, é do Escritório de Informação do Conselho de Estado chinês, citado pela AP. A agência diz que a China lidera a produção de robôs avançados em escala, com fábricas rápidas, preços competitivos e subsídios estatais.",
+        "A Unitree, fabricante mais conhecida, já disse que mais de 40% da receita vem do exterior. Suas ações caíram mais de 8% na terça (1º); as da UBTech, mais de 3%. A UBTech afirmou que, por ora, não vê impacto direto no negócio (AP). A Unitree não respondeu à agência."
+      ]
+    },
+    {
+      "type": "compare",
+      "kicker": "Balanço",
+      "heading": "O que se sabe e o que ainda não se sabe",
+      "a": {
+        "title": "O que se sabe",
+        "lines": [
+          "A regra vale a partir de 29 de dezembro de 2026",
+          "É licença, não proibição: o governo diz que aprovará pedidos dentro das regras",
+          "Robô de duas pernas sozinho, o humanoide comum, fica de fora",
+          "Software e tecnologia de qualquer robô com pernas entram, não só dos grandes"
+        ]
+      },
+      "b": {
+        "title": "O que ainda não se sabe",
+        "lines": [
+          "Quantos pedidos serão aprovados, e em quanto tempo",
+          "Quais modelos de cada empresa cruzam a régua",
+          "Se fabricantes vão mudar a produção para fora da China, como prevê o analista Lian Jye Su, da Omdia (AP)",
+          "O efeito nos preços para quem compra robôs no exterior"
+        ]
+      }
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três coisas para contar no jantar",
+      "check": [
+        "**A China passou a tratar robô com pernas como tecnologia sensível.** A partir de 29 de dezembro, exportar um precisa de licença do governo.",
+        "**A régua é física:** pulo de 60 cm, 20 km/h, 80 kg, 15 km de autonomia, rádio ou satélite. Cumprir um critério basta. Juntas fortes, softwares e dez tecnologias também entram.",
+        "**Não é proibição.** O governo diz que vai aprovar pedidos dentro das regras. Robôs de duas pernas, os humanoides, ficam fora da lista de produtos, mas o software deles não."
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "Ministério do Comércio e Administração-Geral de Alfândegas da China, Comunicado nº 63 de 2026, 30 nov. 2026 (texto integral reproduzido em The Paper e IT之家/iFeng)",
+          "what": "Itens controlados e critérios técnicos; juntas (200 N·m e 100 N·m/kg); quatro softwares; dez tecnologias; exceções; vigência em 29 dez.; perguntas e respostas do porta-voz"
+        },
+        {
+          "who": "Xinhua (news.cn), 30 nov. 2026",
+          "what": "Comunicado conjunto; vigência em 29 de dezembro; \"reconhecimento e desativação de explosivos\"; pedidos dentro das regras serão aprovados"
+        },
+        {
+          "who": "AP (via BNN Bloomberg), \"What to know as China tightens export controls on advanced robots\", 1º dez. 2026",
+          "what": "Critérios; licença e não proibição; humanoides de fora; 70% das vendas de quadrúpedes (Conselho de Estado, julho); Unitree (40% da receita no exterior, queda de 8%); UBTech; citações de Rui Ma, Kyle Chan e Lian Jye Su"
+        },
+        {
+          "who": "The Standard (Hong Kong), 30 nov. 2026; Interesting Engineering (Jijo Malayil), 1º dez. 2026",
+          "what": "Declaração do porta-voz sobre segurança nacional e não proliferação; lista de critérios, 65 kg sem bateria, comunicação por rádio ou satélite"
+        },
+        {
+          "who": "Fotos",
+          "what": "Anthony Enrriquez e Mika Baumeister, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "A China vende a maior parte dos robôs de quatro patas do mundo. Agora quer decidir quais deles saem do país.\n\nO Ministério do Comércio e a alfândega chinesa publicaram em 30 de novembro um comunicado que, a partir de 29 de dezembro, exige licença para exportar robôs com pernas acima de certa régua (60 cm de pulo, 20 km/h, 80 kg, 15 km de autonomia, rádio ou satélite), além de juntas fortes, quatro tipos de software e dez tecnologias. O governo diz que é por causa do uso militar, como reconhecimento e desativação de explosivos, e que vai aprovar pedidos dentro das regras. Humanoides de duas pernas ficam fora da lista de produtos; o software deles, não.\n\nVocê acha que robô vai virar o novo chip nessa disputa entre países?\n\n—\nFontes no último slide.\n\n#TheTechRoom #tecnologia #robotica #china #robos #exportacao #geopolitica"
+}

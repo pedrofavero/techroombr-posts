@@ -1,0 +1,178 @@
+{
+  "slug": "celular-conta-passos",
+  "categoria": "COMO FUNCIONA",
+  "theme": "dark",
+  "display": "sans",
+  "masthead": "The Tech Room",
+  "handle": "@techroombr",
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "fotos/celular-conta-passos-2.jpg",
+      "title": "Seu celular não vê seus pés. Ele sente os solavancos",
+      "dek": "Dentro do aparelho há um chip com uma massa minúscula presa por molas. A cada passo, o tranco do corpo empurra essa massa, e um programa procura o ritmo do caminhar nesse vai e vem. Ele só começa a contar depois de alguns passos seguidos.",
+      "swipe": "arraste →"
+    },
+    {
+      "type": "inner",
+      "kicker": "Por dentro",
+      "heading": "Uma massa presa por molas num chip",
+      "photo": "fotos/celular-conta-passos-3.jpg",
+      "caption": "Foto: Marcos Paulo Prado / Unsplash",
+      "body": [
+        "O sensor que conta passos é o **acelerômetro**, um chip que mede o quanto o celular muda de velocidade. É o mesmo que gira a tela quando você deita o aparelho (STMicroelectronics).",
+        "Por dentro, ele é mecânico: \"uma massa de prova suspensa por molas minúsculas\" que \"se desloca em resposta ao movimento\" (ST, tradução livre). Pense numa bolinha presa por elásticos dentro de uma caixinha: quando o ônibus freia, a bolinha vai para a frente."
+      ]
+    },
+    {
+      "type": "diagram",
+      "kicker": "O desenho",
+      "heading": "O tranco do passo move a massa; a placa mede",
+      "svg": "<svg viewBox='0 0 700 380' fill='none' stroke='currentColor' stroke-width='3'><rect x='60' y='60' width='580' height='260' rx='16'/><text x='80' y='95' font-size='20' fill='currentColor' stroke='none'>chip acelerômetro</text><rect x='270' y='150' width='160' height='90' rx='8' stroke='var(--accent)' stroke-width='5'/><text x='290' y='203' font-size='20' fill='var(--accent)' stroke='none'>massa</text><path d='M110 195 l20 -15 l20 30 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 15'/><path d='M430 195 l20 -15 l20 30 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 15'/><line x1='110' y1='140' x2='110' y2='250'/><line x1='590' y1='140' x2='590' y2='250'/><text x='120' y='285' font-size='20' fill='currentColor' stroke='none'>mola</text><text x='520' y='285' font-size='20' fill='currentColor' stroke='none'>mola</text><line x1='300' y1='260' x2='400' y2='260' stroke='var(--accent)' stroke-width='5'/><line x1='300' y1='300' x2='400' y2='300' stroke-width='5'/><text x='410' y='307' font-size='20' fill='currentColor' stroke='none'>placa fixa</text><path d='M350 245 v12' stroke-dasharray='4 4'/><text x='255' y='135' font-size='20' fill='var(--accent)' stroke='none'>passo ↕ a massa sobe e desce</text></svg>",
+      "caption": "A massa é a placa móvel; embaixo fica a placa fixa. A cada solavanco, a distância muda e o chip registra um pico (STMicroelectronics, simplificado).",
+      "body": [
+        "Quando a massa se mexe, muda a distância até a placa fixa, e com isso a **capacitância**, a capacidade de guardar carga elétrica entre as duas. Um circuito no chip mede essa mudança e calcula a aceleração (ST). O chip mede em três direções; por isso, diz Neil Zhao, da Analog Devices, ao menos um eixo mostra o ritmo do passo, não importa como o aparelho é carregado."
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "Passo a passo",
+      "heading": "Do solavanco ao número na tela",
+      "steps": [
+        {
+          "title": "Medir 50 vezes por segundo",
+          "text": "O projeto da Analog Devices lê o acelerômetro 50 vezes por segundo. A cada 50 leituras, o programa anota o valor máximo e o mínimo e traça uma linha no meio: o **limiar**, que se ajusta sozinho conforme o jeito de andar."
+        },
+        {
+          "title": "Achar o ritmo",
+          "text": "Cada passo é um pico de aceleração seguido de um vale. Quando o sinal cruza o limiar descendo, conta-se um passo possível. O programa olha o eixo com a maior variação."
+        },
+        {
+          "title": "Checar o tempo",
+          "text": "Dois passos de verdade ficam entre 0,2 e 2,0 segundos um do outro, pela regra da Analog Devices. Solavanco mais rápido ou mais lento que isso não é passo."
+        },
+        {
+          "title": "Só contar depois de uma sequência",
+          "text": "O contador fica em modo de busca até ver passos válidos seguidos: quatro no projeto de 2010 da Analog Devices, oito no de um chip mais novo da mesma empresa. Um passo inválido devolve tudo ao modo de busca."
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "kicker": "Erro medido",
+      "heading": "Num teste da fabricante, 97,4% de acerto na média",
+      "bars": [
+        {
+          "name": "Caminhar 100 passos",
+          "value": 99,
+          "label": "99 contados"
+        },
+        {
+          "name": "Caminhar com as mãos ocupadas, 100",
+          "value": 101,
+          "label": "101 contados"
+        },
+        {
+          "name": "Parar a cada 10 passos e virar, 50",
+          "value": 53,
+          "label": "53 contados"
+        },
+        {
+          "name": "Correr 100 passos",
+          "value": 103,
+          "label": "103 contados"
+        },
+        {
+          "name": "Subir e descer escada, 96",
+          "value": 98,
+          "label": "98 contados"
+        }
+      ],
+      "note": "Nota de aplicação AN-2554 da Analog Devices, com o chip ADXL367 preso ao pulso de uma única pessoa. Pior caso: parar e virar a cada 10 passos (94,3% de acerto).",
+      "body": [
+        "É um teste da própria fabricante, com uma pessoa só, e não vale como medida de todo celular ou relógio. Mostra o padrão: andar reto conta quase certo; parar, virar e correr é onde o programa se confunde."
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Na prática",
+      "heading": "Por que ele conta passo no ônibus e perde no semáforo",
+      "body": [
+        "Por isso o número do celular e o do relógio quase nunca batem: cada um tem seu sensor, seu limiar e sua sequência mínima. E a distância é uma estimativa: no projeto da Analog Devices, o tamanho do passo é chutado pela altura da pessoa e pelo ritmo, de um quinto da altura, no passo lento, a 1,2 vez a altura, correndo.",
+        "Para não somar qualquer tranco, os chips da STMicroelectronics usam duas trancas:"
+      ],
+      "bullets": [
+        "**Força mínima.** Nos chips da ST, há um limiar de \"força mínima que pode valer como passo\" (tradução livre).",
+        "**Passos de aquecimento.** A ST chama de \"debounce steps\" o número mínimo de passos seguidos antes de o contador começar a subir. O exemplo da empresa: parar no semáforo, dar dois passos e parar de novo não conta."
+      ],
+      "lead": "Os erros vêm da mesma ideia que faz o sensor funcionar: ele sente solavancos, não pés."
+    },
+    {
+      "type": "card",
+      "kicker": "Ficha",
+      "heading": "O contador de passos em números",
+      "rows": [
+        {
+          "k": "Sensor",
+          "v": "Acelerômetro de 3 eixos; massa sobre molas, leitura por capacitância"
+        },
+        {
+          "k": "Leituras",
+          "v": "50 por segundo (projetos da Analog Devices)"
+        },
+        {
+          "k": "Intervalo válido",
+          "v": "De 0,2 a 2,0 segundos entre dois passos"
+        },
+        {
+          "k": "Sequência mínima",
+          "v": "4 passos seguidos (2010) ou 8 (chip ADXL367)"
+        },
+        {
+          "k": "Consumo",
+          "v": "0,4 microampère no modo de baixo consumo, no chip da ST (2017)"
+        },
+        {
+          "k": "Acerto no teste",
+          "v": "97,4% na média, uma pessoa, no pulso (AN-2554)"
+        }
+      ]
+    },
+    {
+      "type": "inner",
+      "kicker": "Para levar",
+      "heading": "Três ideias para recontar",
+      "check": [
+        "**O celular conta solavancos, não pés.** Uma massa presa por molas dentro de um chip se mexe a cada passo; a mudança de distância para uma placa fixa vira sinal elétrico.",
+        "**Um programa procura o ritmo:** picos de aceleração entre 0,2 e 2,0 segundos um do outro, e só começa a contar depois de uma sequência de passos seguidos.",
+        "**O número é uma estimativa.** No teste da fabricante, 97,4% de acerto na média, pior ao parar e virar. A distância é calculada pela altura e pelo ritmo, não medida."
+      ]
+    },
+    {
+      "type": "sources",
+      "items": [
+        {
+          "who": "STMicroelectronics, \"How does a MEMS sensor work?\" (st.com, Essentials and Insights)",
+          "what": "Massa de prova suspensa por molas; placa fixa e placa móvel; mudança de distância muda a capacitância; circuito no chip calcula a aceleração; exemplos da rotação da tela e do airbag"
+        },
+        {
+          "who": "Neil Zhao, \"Full-Featured Pedometer Design Realized with 3-Axis Digital Accelerometer\", Analog Dialogue vol. 44, jun. 2010 (analog.com)",
+          "what": "50 leituras por segundo; limiar = (máximo + mínimo)/2 a cada 50 amostras; passo ao cruzar o limiar descendo; janela de 0,2 a 2,0 s; quatro passos válidos seguidos; eixo com maior variação; tamanho do passo por altura e ritmo"
+        },
+        {
+          "who": "Analog Devices, nota de aplicação AN-2554, \"Step Counting Using the ADXL367\" (analog.com)",
+          "what": "Oito passos consecutivos; 50 Hz; acerto médio de 97,4% e 94,3% no pior caso; tabela do teste com uma pessoa, chip no pulso"
+        },
+        {
+          "who": "STMicroelectronics, blog, \"A Pedometer in ST's MEMS: Make Every Step Count by Choosing the Ones That Count\", 25 jan. 2017",
+          "what": "Sensores LSM6DSL/LSM6DSM; \"debounce steps\" e \"minimum threshold\"; exemplo do semáforo; 0,4 µA em baixo consumo; leitura por capacitância"
+        },
+        {
+          "who": "Fotos",
+          "what": "Jan Ledermann e Marcos Paulo Prado, via Unsplash"
+        }
+      ]
+    }
+  ],
+  "legenda": "O contador de passos do celular é uma peça mecânica: uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.\n\nA mudança de distância entre essa massa e uma placa fixa vira sinal elétrico. Um programa lê o sensor 50 vezes por segundo, traça um limiar que se ajusta ao seu jeito de andar e só aceita como passo um pico que caia entre 0,2 e 2,0 segundos do anterior. Ele também espera uma sequência de passos seguidos antes de começar a contar, para não somar o solavanco do ônibus. Num teste da própria fabricante de chips, com uma pessoa, o acerto médio foi de 97,4%, pior ao parar e virar.\n\nO seu celular e o seu relógio contam o mesmo número de passos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #comofunciona #tecnologia #celular #passos #acelerometro #sensores"
+}
