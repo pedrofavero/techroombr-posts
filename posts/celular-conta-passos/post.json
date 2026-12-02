@@ -164,7 +164,7 @@
         },
         {
           "who": "STMicroelectronics, blog, \"A Pedometer in ST's MEMS: Make Every Step Count by Choosing the Ones That Count\", 25 jan. 2017",
-          "what": "Sensores LSM6DSL/LSM6DSM; \"debounce steps\" e \"minimum threshold\"; exemplo do semáforo; 0,4 µA em baixo consumo; leitura por capacitância"
+          "what": "Sensores LSM6DSL/LSM6DSM; \"debounce steps\" e \"minimum threshold\"; exemplo da faixa de pedestres; 0,4 µA em baixo consumo; leitura por capacitância"
         },
         {
           "who": "Fotos",

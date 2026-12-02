@@ -1,0 +1,78 @@
+{
+  "slug": "celular-conta-passos",
+  "style": "planta",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "voice_rate": "+10%",
+  "captions": true,
+  "scenes": [
+    {
+      "kicker": "Como funciona",
+      "anim": {
+        "type": "hook",
+        "big": "Seu celular não vê seus pés",
+        "line": "ele sente os ==solavancos==",
+        "fonte": "síntese do carrossel; mecânica: STMicroelectronics"
+      },
+      "say": "Seu celular não vê seus pés. Ele sente os solavancos."
+    },
+    {
+      "kicker": "Por dentro",
+      "anim": {
+        "type": "draw",
+        "svg": "<svg viewBox='0 0 900 420'><rect x='60' y='40' width='780' height='340' rx='20'/><text x='80' y='80'>chip acelerômetro</text><line x1='130' y1='150' x2='130' y2='290'/><line x1='770' y1='150' x2='770' y2='290'/><path d='M130 220 l25 -22 l30 44 l30 -44 l30 44 l30 -44 l30 44 l25 -22'/><path d='M770 220 l-25 -22 l-30 44 l-30 -44 l-30 44 l-30 -44 l-30 44 l-25 -22'/><rect class='acc' x='330' y='165' width='240' height='110' rx='10'/><text class='acc' x='395' y='228'>massa</text><line x1='350' y1='330' x2='550' y2='330'/><text x='580' y='338'>placa fixa</text><path class='acc' d='M450 120 l0 -40 M435 95 l15 -15 l15 15'/><text x='180' y='340'>mola</text><text x='660' y='340'>mola</text></svg>",
+        "caption": "uma massa presa por molas; a cada tranco, ela se mexe e a distância até a placa muda",
+        "fonte": "STMicroelectronics, \"How does a MEMS sensor work?\""
+      },
+      "say": "No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra, e um circuito mede o movimento."
+    },
+    {
+      "kicker": "O programa",
+      "anim": {
+        "type": "number",
+        "value": 50,
+        "decimals": 0,
+        "unit": " vezes",
+        "label": "por segundo o programa lê o sensor, no projeto da Analog Devices",
+        "fonte": "Neil Zhao, Analog Devices, Analog Dialogue, 2010"
+      },
+      "say": "No projeto de uma fabricante de chips, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo."
+    },
+    {
+      "kicker": "A regra",
+      "anim": {
+        "type": "write",
+        "title": "Mas nem todo tranco vale",
+        "lines": [
+          "só é passo entre ==0,2 e 2 segundos== do anterior",
+          "e só conta depois de ==4 passos seguidos== (projeto de 2010)"
+        ],
+        "fonte": "Neil Zhao, Analog Devices, Analog Dialogue, 2010"
+      },
+      "say": "Mas nem todo tranco vale. Nesse projeto, só conta passo entre 0,2 e 2 segundos do anterior, e só depois de 4 seguidos."
+    },
+    {
+      "kicker": "O erro",
+      "anim": {
+        "type": "number",
+        "value": 97.4,
+        "decimals": 1,
+        "unit": "%",
+        "label": "de acerto na média, num teste da fabricante do chip com uma pessoa só; pior ao parar e virar",
+        "fonte": "Analog Devices, nota de aplicação AN-2554"
+      },
+      "say": "Num teste da fabricante, com uma pessoa só, o acerto médio foi de 97,4%. Pior ao parar e virar."
+    },
+    {
+      "end": true,
+      "title": "Fontes",
+      "lines": [
+        "STMicroelectronics, \"How does a MEMS sensor work?\"",
+        "Neil Zhao, Analog Dialogue vol. 44, jun. 2010",
+        "Analog Devices, AN-2554 (ADXL367)"
+      ],
+      "say": "Fontes no primeiro comentário."
+    }
+  ],
+  "legenda": "O contador de passos do celular não vê seus pés: é uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.\n\nUm programa lê o sensor 50 vezes por segundo, só aceita como passo um pico entre 0,2 e 2,0 segundos do anterior e só começa a contar depois de alguns passos seguidos. O acerto é uma estimativa: num teste da própria fabricante de chips, com uma pessoa só, a média foi de 97,4%, pior ao parar e virar.\n\nManda para quem compara os passos do celular com os do relógio.\n\n—\nFontes no primeiro comentário.\n\n#comofunciona #celular #passos #acelerometro #tecnologia",
+  "fontes_comentario": "Fontes: STMicroelectronics, \"How does a MEMS sensor work?\" (st.com, Essentials and Insights): massa de prova suspensa por molas; placa fixa e placa móvel; mudança de distância muda a capacitância; circuito no chip calcula a aceleração. Neil Zhao, \"Full-Featured Pedometer Design Realized with 3-Axis Digital Accelerometer\", Analog Dialogue vol. 44, jun. 2010 (analog.com): 50 leituras por segundo; limiar = (máximo + mínimo)/2 a cada 50 amostras; passo ao cruzar o limiar descendo; janela de 0,2 a 2,0 s; quatro passos válidos seguidos; tamanho do passo por altura e ritmo. Analog Devices, nota de aplicação AN-2554, \"Step Counting Using the ADXL367\" (analog.com): oito passos consecutivos; 50 Hz; acerto médio de 97,4% e 94,3% no teste com pior resultado; uma pessoa, chip no pulso. STMicroelectronics, blog, \"A Pedometer in ST's MEMS: Make Every Step Count by Choosing the Ones That Count\", 25 jan. 2017: \"debounce steps\" e \"minimum threshold\"; exemplo da faixa de pedestres; 0,4 µA em baixo consumo."
+}
