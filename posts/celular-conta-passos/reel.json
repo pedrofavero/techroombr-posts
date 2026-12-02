@@ -23,7 +23,7 @@
         "caption": "uma massa presa por molas; a cada tranco, ela se mexe e a distância até a placa muda",
         "fonte": "STMicroelectronics, \"How does a MEMS sensor work?\""
       },
-      "say": "No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra, e um circuito mede o movimento."
+      "say": "No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra, e um circuito mede isso."
     },
     {
       "kicker": "O programa",
@@ -35,7 +35,7 @@
         "label": "por segundo o programa lê o sensor, no projeto da Analog Devices",
         "fonte": "Neil Zhao, Analog Devices, Analog Dialogue, 2010"
       },
-      "say": "No projeto de uma fabricante de chips, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo."
+      "say": "Num projeto de fabricante, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo."
     },
     {
       "kicker": "A regra",
@@ -48,7 +48,7 @@
         ],
         "fonte": "Neil Zhao, Analog Devices, Analog Dialogue, 2010"
       },
-      "say": "Mas nem todo tranco vale. Nesse projeto, só conta passo entre 0,2 e 2 segundos do anterior, e só depois de 4 seguidos."
+      "say": "Mas nem todo tranco vale. Ali, só conta passo entre 0,2 e 2 segundos do anterior, e só depois de 4 seguidos."
     },
     {
       "kicker": "O erro",
