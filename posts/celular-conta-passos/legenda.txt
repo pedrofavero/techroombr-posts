@@ -1,6 +1,6 @@
 O contador de passos do celular é uma peça mecânica: uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.
 
-A mudança de distância entre essa massa e uma placa fixa vira sinal elétrico. Um programa lê o sensor 50 vezes por segundo, traça um limiar que se ajusta ao seu jeito de andar e só aceita como passo um pico que caia entre 0,2 e 2,0 segundos do anterior. Ele também espera uma sequência de passos seguidos antes de começar a contar, para não somar o solavanco do ônibus. Num teste da própria fabricante de chips, com uma pessoa, o acerto médio foi de 97,4%, pior ao parar e virar.
+A mudança de distância entre essa massa e uma placa fixa vira sinal elétrico. Um programa lê o sensor 50 vezes por segundo, traça um limiar atualizado a cada 50 leituras e só aceita como passo um pico que caia entre 0,2 e 2,0 segundos do anterior. Ele também espera uma sequência de passos seguidos antes de começar a contar, para não somar os movimentos de quem espera o sinal numa faixa de pedestres. Num teste da própria fabricante de chips, com uma pessoa, o acerto médio foi de 97,4%, pior ao parar e virar.
 
 O seu celular e o seu relógio contam o mesmo número de passos?
 

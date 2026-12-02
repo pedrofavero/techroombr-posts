@@ -20,7 +20,7 @@
       "photo": "fotos/celular-conta-passos-3.jpg",
       "caption": "Foto: Marcos Paulo Prado / Unsplash",
       "body": [
-        "O sensor que conta passos é o **acelerômetro**, um chip que mede o quanto o celular muda de velocidade. É o mesmo que gira a tela quando você deita o aparelho (STMicroelectronics).",
+        "O sensor que conta passos é o **acelerômetro**, um chip que mede a aceleração do celular, isto é, o quanto ele muda de velocidade. A fabricante STMicroelectronics cita a rotação da tela do celular e o airbag do carro entre os usos desse tipo de sensor.",
         "Por dentro, ele é mecânico: \"uma massa de prova suspensa por molas minúsculas\" que \"se desloca em resposta ao movimento\" (ST, tradução livre). Pense numa bolinha presa por elásticos dentro de uma caixinha: quando o ônibus freia, a bolinha vai para a frente."
       ]
     },
@@ -41,11 +41,11 @@
       "steps": [
         {
           "title": "Medir 50 vezes por segundo",
-          "text": "O projeto da Analog Devices lê o acelerômetro 50 vezes por segundo. A cada 50 leituras, o programa anota o valor máximo e o mínimo e traça uma linha no meio: o **limiar**, que se ajusta sozinho conforme o jeito de andar."
+          "text": "O projeto da Analog Devices lê o acelerômetro 50 vezes por segundo. A cada 50 leituras, o programa anota o valor máximo e o mínimo e traça uma linha no meio: o **limiar**, que é atualizado o tempo todo."
         },
         {
           "title": "Achar o ritmo",
-          "text": "Cada passo é um pico de aceleração seguido de um vale. Quando o sinal cruza o limiar descendo, conta-se um passo possível. O programa olha o eixo com a maior variação."
+          "text": "Numa nota mais nova da Analog Devices, cada passo aparece como um pico de aceleração seguido de um vale. No projeto de 2010, conta-se um passo possível quando o sinal cruza o limiar descendo, no eixo com a maior variação."
         },
         {
           "title": "Checar o tempo",
@@ -88,7 +88,7 @@
           "label": "98 contados"
         }
       ],
-      "note": "Nota de aplicação AN-2554 da Analog Devices, com o chip ADXL367 preso ao pulso de uma única pessoa. Pior caso: parar e virar a cada 10 passos (94,3% de acerto).",
+      "note": "Nota de aplicação AN-2554 da Analog Devices, com o chip ADXL367 preso ao pulso de uma única pessoa. Teste com pior resultado: parar e virar a cada 10 passos (94,3% de acerto).",
       "body": [
         "É um teste da própria fabricante, com uma pessoa só, e não vale como medida de todo celular ou relógio. Mostra o padrão: andar reto conta quase certo; parar, virar e correr é onde o programa se confunde."
       ]
@@ -96,16 +96,15 @@
     {
       "type": "inner",
       "kicker": "Na prática",
-      "heading": "Por que ele conta passo no ônibus e perde no semáforo",
+      "heading": "Duas trancas contra o solavanco que não é passo",
       "body": [
-        "Por isso o número do celular e o do relógio quase nunca batem: cada um tem seu sensor, seu limiar e sua sequência mínima. E a distância é uma estimativa: no projeto da Analog Devices, o tamanho do passo é chutado pela altura da pessoa e pelo ritmo, de um quinto da altura, no passo lento, a 1,2 vez a altura, correndo.",
-        "Para não somar qualquer tranco, os chips da STMicroelectronics usam duas trancas:"
+        "A distância também é uma estimativa: no projeto da Analog Devices, o tamanho do passo é calculado pela altura da pessoa e pelo ritmo, de um quinto da altura, com até 2 passos a cada 2 segundos, a 1,2 vez a altura, com 8 ou mais passos no mesmo intervalo."
       ],
       "bullets": [
         "**Força mínima.** Nos chips da ST, há um limiar de \"força mínima que pode valer como passo\" (tradução livre).",
-        "**Passos de aquecimento.** A ST chama de \"debounce steps\" o número mínimo de passos seguidos antes de o contador começar a subir. O exemplo da empresa: parar no semáforo, dar dois passos e parar de novo não conta."
+        "**Passos de aquecimento.** A ST chama de \"debounce steps\" o número mínimo de passos seguidos antes de o contador começar a subir. O exemplo da empresa: quem corre e para numa faixa de pedestres não deve ter os movimentos da espera contados; o contador volta a subir quando a pessoa retoma o ritmo."
       ],
-      "lead": "Os erros vêm da mesma ideia que faz o sensor funcionar: ele sente solavancos, não pés."
+      "lead": "O sensor sente solavancos, não pés. Para não contar qualquer tranco, os chips da STMicroelectronics usam dois parâmetros:"
     },
     {
       "type": "card",
@@ -130,7 +129,7 @@
         },
         {
           "k": "Consumo",
-          "v": "0,4 microampère no modo de baixo consumo, no chip da ST (2017)"
+          "v": "0,4 microampère em modo de baixo consumo, nos sensores da ST (2017)"
         },
         {
           "k": "Acerto no teste",
@@ -153,7 +152,7 @@
       "items": [
         {
           "who": "STMicroelectronics, \"How does a MEMS sensor work?\" (st.com, Essentials and Insights)",
-          "what": "Massa de prova suspensa por molas; placa fixa e placa móvel; mudança de distância muda a capacitância; circuito no chip calcula a aceleração; exemplos da rotação da tela e do airbag"
+          "what": "Massa de prova suspensa por molas; placa fixa e placa móvel; mudança de distância muda a capacitância; circuito no chip calcula a aceleração; rotação da tela e airbag como usos de sensores MEMS"
         },
         {
           "who": "Neil Zhao, \"Full-Featured Pedometer Design Realized with 3-Axis Digital Accelerometer\", Analog Dialogue vol. 44, jun. 2010 (analog.com)",
@@ -174,5 +173,5 @@
       ]
     }
   ],
-  "legenda": "O contador de passos do celular é uma peça mecânica: uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.\n\nA mudança de distância entre essa massa e uma placa fixa vira sinal elétrico. Um programa lê o sensor 50 vezes por segundo, traça um limiar que se ajusta ao seu jeito de andar e só aceita como passo um pico que caia entre 0,2 e 2,0 segundos do anterior. Ele também espera uma sequência de passos seguidos antes de começar a contar, para não somar o solavanco do ônibus. Num teste da própria fabricante de chips, com uma pessoa, o acerto médio foi de 97,4%, pior ao parar e virar.\n\nO seu celular e o seu relógio contam o mesmo número de passos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #comofunciona #tecnologia #celular #passos #acelerometro #sensores"
+  "legenda": "O contador de passos do celular é uma peça mecânica: uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.\n\nA mudança de distância entre essa massa e uma placa fixa vira sinal elétrico. Um programa lê o sensor 50 vezes por segundo, traça um limiar atualizado a cada 50 leituras e só aceita como passo um pico que caia entre 0,2 e 2,0 segundos do anterior. Ele também espera uma sequência de passos seguidos antes de começar a contar, para não somar os movimentos de quem espera o sinal numa faixa de pedestres. Num teste da própria fabricante de chips, com uma pessoa, o acerto médio foi de 97,4%, pior ao parar e virar.\n\nO seu celular e o seu relógio contam o mesmo número de passos?\n\n—\nFontes no último slide.\n\n#TheTechRoom #comofunciona #tecnologia #celular #passos #acelerometro #sensores"
 }
