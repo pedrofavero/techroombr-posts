@@ -1,0 +1,33 @@
+{
+ "slug": "celular-conta-passos",
+ "total_s": 35.5,
+ "scenes": [
+  {
+   "dur": 3.5,
+   "start": 0.0
+  },
+  {
+   "dur": 7.0,
+   "start": 3.4
+  },
+  {
+   "dur": 7.0,
+   "start": 10.3
+  },
+  {
+   "dur": 8.5,
+   "start": 17.2
+  },
+  {
+   "dur": 7.5,
+   "start": 25.6
+  },
+  {
+   "dur": 2.5,
+   "start": 33.0
+  }
+ ],
+ "words": 100,
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "fake_tts": false
+}

@@ -1,0 +1,10 @@
+O contador de passos do celular não vê seus pés: é uma massa presa por molas dentro de um chip, que se mexe a cada tranco do corpo.
+
+Um programa lê o sensor 50 vezes por segundo, só aceita como passo um pico entre 0,2 e 2,0 segundos do anterior e só começa a contar depois de alguns passos seguidos. O acerto é uma estimativa: num teste da própria fabricante de chips, com uma pessoa só, a média foi de 97,4%, pior ao parar e virar.
+
+Manda para quem compara os passos do celular com os do relógio.
+
+—
+Fontes no primeiro comentário.
+
+#comofunciona #celular #passos #acelerometro #tecnologia
