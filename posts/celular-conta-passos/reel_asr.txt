@@ -1,10 +1,10 @@
-semelhança roteiro x áudio: 98.1%
+semelhança roteiro x áudio: 95.8%
 números do roteiro: 50, 0.2, 2, 4, 97.4
-números ouvidos:    50, 0.2, 2, 4, 97.4
+números ouvidos:    50, 0.2, 2, 97.4, 4
 números: todos ouvidos
 
 ROTEIRO:
-Seu celular não vê seus pés. Ele sente os solavancos. No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra, e um circuito mede o movimento. No projeto de uma fabricante de chips, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo. Mas nem todo tranco vale. Nesse projeto, só conta passo entre 0,2 e 2 segundos do anterior, e só depois de 4 seguidos. Num teste da fabricante, com uma pessoa só, o acerto médio foi de 97,4%. Pior ao parar e virar. Fontes no primeiro comentário.
+Seu celular não vê seus pés. Ele sente os solavancos. No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra, e um circuito mede isso. Num projeto de fabricante, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo. Mas nem todo tranco vale. Ali, só conta passo entre 0,2 e 2 segundos do anterior, e só depois de 4 seguidos. Num teste da fabricante, com uma pessoa só, o acerto médio foi de 97,4%. Pior ao parar e virar. Fontes no primeiro comentário.
 
 OUVIDO:
-Seu celular não vê seus pés, ele sente os solavancos. No chip há uma massa minúscula presa por molas. A cada passo, o tranco a empurra e um circuito médio o movimento. No projeto de uma fabricante de chips, o programa lê o sensor 50 vezes por segundo e procura o ritmo do passo. Mas nem em todo o tranco vale. Nesse projeto, só conta passo entre 0,2 e 2 segundos do anterior e só depois de 4 seguidos. Num teste da fabricante com uma pessoa só, o acerto médio foi de 97,4%. Pior ao parar e virar. Fontes no primeiro comentário.
+Seu celular não vê seus pés, ele sente os solavancos. No chipa uma massa minúscula presa por molas. A cada passo o tranco a empurra e um circuito mede isso. Num projeto de fabricante, o programa leu sensor 50 vezes por segundo e procura o ritmo do passo. Mas nem todo tranco vale. Ali só conta passo entre 0,2 e 2 segundos do anterior e só depois de quatro seguidos. Num teste da fabricante com uma pessoa só, o acerto médio foi de 97,4%. Pior ao parar e virar. Fontes no primeiro comentário.
